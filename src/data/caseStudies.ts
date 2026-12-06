@@ -1,7 +1,7 @@
 import data from './caseStudies.json';
 
 export type CaseStudy = {
-  slug: string; date: string; category: string; industry: string; type: string;
+  slug: string; date: string; published: string; category: string; industry: string; type: string;
   title: string; summary: string; headline: { value: string; label: string };
   readings: [string, string][]; sourceLabel: string; seoTitle: string; seoDescription: string;
   intro: string; question: string; period: string; source: string; reviewed: string[];

@@ -6,9 +6,9 @@ import Footer from '@/components/Footer';
 import { MotionConfig } from 'framer-motion';
 import ScrollProgress from '@/components/ScrollProgress';
 
-type PageFrameProps = { kicker: string; title: string; intro: string; children: ReactNode; actions?: Array<{ label: string; href: string; primary?: boolean; external?: boolean }>; next?: { title: string; href: string; label: string } | false };
+type PageFrameProps = { kicker: string; title: string; intro: string; children: ReactNode; actions?: Array<{ label: string; href: string; primary?: boolean; external?: boolean }>; next?: { title: string; href: string; label: string } | false; parent?: { label: string; href: string } };
 
-export default function PageFrame({ kicker, title, intro, children, titleTag, metaDescription, actions = [], next }: PageFrameProps) {
+export default function PageFrame({ kicker, title, intro, children, actions = [], next, parent }: PageFrameProps) {
   const location = useLocation();
   useEffect(() => { window.scrollTo(0, 0); }, [location.pathname]);
 
@@ -31,6 +31,7 @@ export default function PageFrame({ kicker, title, intro, children, titleTag, me
           <ol className="flex min-w-0 flex-wrap items-center gap-x-2 gap-y-1">
             <li><Link to="/">Home</Link></li>
             <li aria-hidden="true">/</li>
+            {parent && <><li><Link to={parent.href}>{parent.label}</Link></li><li aria-hidden="true">/</li></>}
             <li className="min-w-0 break-words" aria-current="page">{title}</li>
           </ol>
         </nav>

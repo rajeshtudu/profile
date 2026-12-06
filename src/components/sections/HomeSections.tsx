@@ -1,5 +1,5 @@
 import HomeExperienceToolsSection from '@/components/sections/HomeExperienceToolsSection';
-import { CaseStudyCards, StackStrip, IntroBio, Specialisms, ProblemsSolved, ServicesOverview, TopicalMapMethod, MarketsStrip, WaysToWork, ClosingCta } from '@/components/sections/HomeSpecialistSections';
+import { CaseStudyCards, StackStrip, IntroBio, Specialisms, ProblemsSolved, ServicesOverview, TopicalMapMethod, MarketsStrip, LatestPosts, WaysToWork, ClosingCta } from '@/components/sections/HomeSpecialistSections';
 
 const HomeSections = () => <>
   <StackStrip />
@@ -14,6 +14,7 @@ const HomeSections = () => <>
   <MarketsStrip />
   <HomeExperienceToolsSection />
   <WaysToWork />
+  <LatestPosts />
   <ClosingCta />
 </>;
 

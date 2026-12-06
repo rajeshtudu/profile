@@ -1,6 +1,8 @@
 import { useEffect } from 'react';
 import { useLocation } from 'react-router-dom';
 import { caseStudies } from '@/data/caseStudies';
+import { blogPosts } from '@/data/blog';
+import { buildPageGraph } from '@/data/schema';
 
 const site = 'https://rajeshtudu.com.np';
 const home = {
@@ -8,10 +10,20 @@ const home = {
   description: 'Rajesh Tudu is an SEO specialist who plans websites around entities and topical maps, with schema, internal links and content.',
 };
 const pageMetadata: Record<string, { title: string; description: string }> = {
+  '/blog': { title: 'SEO Blog | Rajesh Tudu', description: 'SEO guides and research from client work and Google Search updates, written in plain language with examples you can apply to your own site.' },
+  ...Object.fromEntries(blogPosts.map(p => [`/blog/${p.slug}`, { title: p.seoTitle, description: p.seoDescription }])),
   ...Object.fromEntries(caseStudies.map(c => [`/case-studies/${c.slug}`, { title: c.seoTitle, description: c.seoDescription }])),
   '/about': {
-    title: 'About Rajesh Tudu | SEO Specialist in Lalitpur',
+    title: 'About Rajesh Tudu | SEO Specialist in Nepal',
     description: 'Rajesh Tudu plans client websites around entities and topical maps, with work across e-commerce, SaaS, health, insurance, B2B and more.',
+  },
+  '/services/seo-audit': {
+    title: 'SEO Audit | Rajesh Tudu',
+    description: 'SEO audit service from Rajesh Tudu: indexing, technical health, relevance, topic coverage, links and entity signals, with a prioritized fix plan. From $300.',
+  },
+  '/services/topical-map': {
+    title: 'Topical Map | Rajesh Tudu',
+    description: 'Topical map service from Rajesh Tudu: entity research, a page plan, content briefs, internal links and schema for your site. From $600.',
   },
   '/services': {
     title: 'Semantic SEO Services | Rajesh Tudu',
@@ -71,41 +83,17 @@ export default function SeoHead() {
     }
     robots.content = page ? 'index,follow' : route === '/' ? 'index,follow' : 'noindex,follow';
 
-    const profileSchema = document.head.querySelector<HTMLScriptElement>('script[data-profile-schema="true"]');
-    if (route === '/' && !profileSchema) {
-      const script = document.createElement('script');
-      script.type = 'application/ld+json';
-      script.dataset.profileSchema = 'true';
-      script.textContent = JSON.stringify({
-        '@context': 'https://schema.org',
-        '@type': 'ProfilePage',
-        mainEntity: { '@type': 'Person', name: 'Rajesh Tudu', jobTitle: 'SEO Specialist', url: `${site}/` },
-        dateModified: '2026-11-19',
-      });
-      document.head.append(script);
-    } else if (route !== '/') {
-      profileSchema?.remove();
-    }
-
+    if (route !== '/') document.head.querySelector('script[data-profile-schema="true"]')?.remove();
+    const graph = buildPageGraph(route, title, description);
     let pageSchema = document.head.querySelector<HTMLScriptElement>('script[data-page-schema="true"]');
-    if (route === '/') {
-      pageSchema?.remove();
-      return;
-    }
+    if (!graph) { pageSchema?.remove(); return; }
     if (!pageSchema) {
       pageSchema = document.createElement('script');
       pageSchema.type = 'application/ld+json';
       pageSchema.dataset.pageSchema = 'true';
       document.head.append(pageSchema);
     }
-    pageSchema.textContent = JSON.stringify({
-      '@context': 'https://schema.org',
-      '@type': route === '/' ? 'ProfilePage' : 'WebPage',
-      name: title,
-      description,
-      url: canonical,
-      isPartOf: { '@type': 'WebSite', name: 'Rajesh Tudu Portfolio', url: `${site}/` },
-    });
+    pageSchema.textContent = JSON.stringify(graph);
   }, [pathname]);
 
   return null;

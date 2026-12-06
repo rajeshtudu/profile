@@ -62,7 +62,8 @@
     "interpretation": "The site became more visible in search and its average position improved slightly, but those extra impressions did not bring more clicks overall. Product and collection pages gained visits while blog pages lost them. The next step is to check which queries drove the new impressions, how click-through rates changed, and how each landing page performs.",
     "limitations": "Search Console page filters can show partial totals, so the page-type figures show direction rather than exact numbers. The comparison shows what changed, not what caused it.",
     "image": null,
-    "imageAlt": ""
+    "imageAlt": "",
+    "published": "2026-12-03"
   },
   {
     "slug": "local-search-review",
@@ -127,7 +128,8 @@
     "interpretation": "The pages that received work grew impressions slightly faster than the site as a whole. Clicks grew more slowly, while organic key events in GA4 also rose. Together, the measures show the site moving in the right direction, though they cannot link one SEO task to a specific lead.",
     "limitations": "The review covers a single month-to-month comparison. Seasonality, demand, site updates and tracking changes can all affect the numbers.",
     "image": null,
-    "imageAlt": ""
+    "imageAlt": "",
+    "published": "2026-12-01"
   },
   {
     "slug": "ecommerce-visibility-sales",
@@ -187,6 +189,7 @@
     "interpretation": "Search clicks, impressions and organic sales all grew over the same period, which shows search visibility turning into revenue. The totals do not show which pages or activities drove the growth.",
     "limitations": "The report does not give exact dates for the comparison period, and it does not isolate the effect of a single SEO change.",
     "image": "case-studies/ecommerce-visibility-sales.png",
-    "imageAlt": "An anonymized report showing 42 thousand Search Console clicks, 1.22 million impressions, and 64.1 thousand pounds in organic sales"
+    "imageAlt": "An anonymized report showing 42 thousand Search Console clicks, 1.22 million impressions, and 64.1 thousand pounds in organic sales",
+    "published": "2026-12-02"
   }
 ]

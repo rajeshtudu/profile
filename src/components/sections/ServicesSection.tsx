@@ -1,11 +1,12 @@
+import { Link } from 'react-router-dom';
 import { useState } from 'react';
 import { motion } from 'framer-motion';
 import { ScanSearch, Network, ShoppingBag, MapPin, Link2, Braces, ClipboardList, ChartNoAxesCombined, Workflow } from 'lucide-react';
 import ScrollReveal from '@/components/ScrollReveal';
 
 const services = [
-  { icon: Network, number: '01', track: '01', title: 'Entity Research & Topical Maps', description: 'Organize search demand into entities, attributes, topics and intent, then map them to existing or planned pages to reveal coverage gaps, URL overlap and internal-link opportunities.', output: 'Topical map + page-level recommendations' },
-  { icon: ClipboardList, number: '02', track: '01', title: 'SEO Audits & Prioritization', description: 'Review indexability, technical health, page relevance, internal links, local presence, and off-page signals against your goals. Separate verified issues from hypotheses, then order the work by impact and effort.', output: 'Prioritized findings + action plan' },
+  { icon: Network, number: '01', track: '01', title: 'Entity Research & Topical Maps', description: 'Organize search demand into entities, attributes, topics and intent, then map them to existing or planned pages to reveal coverage gaps, URL overlap and internal-link opportunities.', output: 'Topical map + page-level recommendations', href: '/services/topical-map/', linkText: 'Topical map details' },
+  { icon: ClipboardList, number: '02', track: '01', title: 'SEO Audits & Prioritization', description: 'Review indexability, technical health, page relevance, internal links, local presence, and off-page signals against your goals. Separate verified issues from hypotheses, then order the work by impact and effort.', output: 'Prioritized findings + action plan', href: '/services/seo-audit/', linkText: 'SEO audit details' },
   { icon: ScanSearch, number: '03', track: '02', title: 'On-Page SEO & Content', description: 'Assess priority pages for search intent, page type, titles and headings, topic coverage, usefulness, and internal links. Recommendations reflect the page’s purpose and the people it needs to serve.', output: 'Page briefs + optimization recommendations' },
   { icon: Braces, number: '04', track: '02', title: 'Technical SEO', description: 'Investigate crawling, indexation, site structure, canonicals, redirects, XML sitemaps, structured data, rendering, and performance. Findings are documented with affected URLs and implementation context.', output: 'Technical review + implementation priorities' },
   { icon: Link2, number: '05', track: '03', title: 'Off-Page SEO', description: 'Review backlink quality, referring-site relevance, competitor link profiles, and credible authority opportunities. Build a direction around relevance and trust, not link volume or indiscriminate outreach.', output: 'Link profile review + opportunity plan' },
@@ -42,6 +43,7 @@ const ServicesSection = () => {
             <h4>{service.title}</h4>
             <p>{service.description}</p>
             <div className="svc-output"><span>Typical deliverable</span><strong>{service.output}</strong></div>
+            {'href' in service && service.href && <Link to={service.href} className="project-link mt-3 inline-block">{service.linkText}</Link>}
           </motion.article>)}
         </div>
       </div>)}

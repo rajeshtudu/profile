@@ -7,7 +7,7 @@ import { caseStudies, caseCategories } from '@/data/caseStudies';
 
 export function CaseCard({ c }: { c: (typeof caseStudies)[number] }) {
   return <Link to={`/case-studies/${c.slug}/`} className="cs-card">
-    <span className="cs-card-tag">{c.category} · {c.industry}</span>
+    <span className="cs-card-tag">{c.category} · {c.industry} · <time dateTime={c.published}>{new Date(c.published + "T00:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" })}</time></span>
     <strong className="cs-card-metric">{c.headline.value}</strong>
     <span className="cs-card-metric-label">{c.headline.label}</span>
     <h3>{c.title}</h3>

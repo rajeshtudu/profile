@@ -10,9 +10,13 @@ import Analytics from "./components/Analytics";
 import Index from "./pages/Index";
 import NotFound from "./pages/NotFound";
 import AboutPage from "./pages/AboutPage";
+import TopicalMapServicePage from './pages/TopicalMapServicePage';
+import SeoAuditServicePage from './pages/SeoAuditServicePage';
 import ServicesPage from "./pages/ServicesPage";
 import CaseStudiesPage from "./pages/CaseStudiesPage";
 import CaseStudyPage from "./pages/CaseStudyPage";
+import BlogPage from "./pages/BlogPage";
+import BlogPostPage from "./pages/BlogPostPage";
 import ContactPage from "./pages/ContactPage";
 import PrivacyPage from "./pages/PrivacyPage";
 
@@ -53,8 +57,12 @@ const App = () => (
             <Route path="/" element={<Index />} />
             <Route path="/about/" element={<AboutPage />} />
             <Route path="/services/" element={<ServicesPage />} />
+            <Route path="/services/topical-map/" element={<TopicalMapServicePage />} />
+            <Route path="/services/seo-audit/" element={<SeoAuditServicePage />} />
             <Route path="/case-studies/" element={<CaseStudiesPage />} />
             <Route path="/case-studies/:caseSlug/" element={<CaseStudyPage />} />
+            <Route path="/blog/" element={<BlogPage />} />
+            <Route path="/blog/:postSlug/" element={<BlogPostPage />} />
             <Route path="/work/" element={<LegacyWorkRedirect />} />
             <Route path="/work/:caseSlug/" element={<LegacyWorkRedirect />} />
             <Route path="/contact/" element={<ContactPage />} />

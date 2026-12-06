@@ -4,6 +4,7 @@ import { Link } from 'react-router-dom';
 import ScrollReveal from '@/components/ScrollReveal';
 import InquiryForm from '@/components/InquiryForm';
 import { caseStudies } from '@/data/caseStudies';
+import { blogPosts } from '@/data/blog';
 
 const stack = ['Google Search Console', 'Google Analytics 4', 'Semrush', 'Ahrefs', 'Screaming Frog', 'SE Ranking', 'Python', 'Shopify', 'WordPress', 'Schema.org', 'Wikidata'];
 
@@ -158,7 +159,7 @@ export function ClosingCta() {
 const strengths = [
   { t: 'Direct Contact', d: 'You work with the person doing the research and the implementation, not an account manager.' },
   { t: 'Plain-Language Updates', d: 'Reports explain what changed, why it matters and what comes next, without jargon.' },
-  { t: 'Built on Client Work', d: 'Every method on this site comes from live client projects, not theory.' },
+  { t: 'Applied on Client Work', d: 'The methods on this site are the ones used on live client projects.' },
 ];
 
 export function IntroBio() {
@@ -167,7 +168,7 @@ export function IntroBio() {
       <div>
         <p className="section-kicker mb-4">About Rajesh Tudu</p>
         <h2 id="intro-title" className="section-heading">About Rajesh Tudu, SEO Specialist at Enfity</h2>
-        <p className="intro-v2-body">I&rsquo;m Rajesh Tudu, based in Lalitpur, Nepal. I started in SEO in 2024 with keyword research and link building, and today I work as an SEO Specialist at Enfity on client sites in e-commerce, SaaS, finance, law, HVAC and other industries.</p>
+        <p className="intro-v2-body">I&rsquo;m Rajesh Tudu, based in Nepal. I started in SEO in 2024 with keyword research and link building, and today I work as an SEO Specialist at Enfity on client sites in e-commerce, SaaS, finance, law, HVAC and other industries.</p>
         <Link to="/about/" className="project-link inline-flex items-center gap-2 mt-6">Read my full SEO background <ArrowUpRight size={15}/></Link>
       </div>
       <ol className="intro-v2-list">
@@ -181,7 +182,7 @@ const problems = [
   { p: 'Pages Competing for One Search', f: 'Search Console data shows which page to keep, merge or redirect.' },
   { p: 'Thin Coverage of the Topic', f: 'A topic plan shows the customer questions the site still misses, in priority order.' },
   { p: 'Search Engines Misread the Brand', f: 'Consistent names, details, schema and profiles help search engines recognize the brand.' },
-  { p: 'Missing From AI Answers', f: 'Clear, direct answers and well-linked pages are easier for AI Overviews and assistants to cite.' },
+  { p: 'Missing From AI Answers', f: 'Clear, direct answers and well-linked pages can be easier for AI Overviews and assistants to cite.' },
   { p: 'Pages Not Indexed or Crawled', f: 'A technical review finds crawling and indexing issues and lists the affected pages.' },
   { p: 'Internal Links With No Plan', f: 'Planned internal links connect related pages and lead visitors to the pages that convert.' },
 ];
@@ -243,7 +244,7 @@ export function WaysToWork() {
   </section>;
 }
 
-const caseCards = caseStudies.slice(0, 3).map(c => ({ slug: c.slug, tag: `${c.category} · ${c.date.slice(0, 4)}`, metric: c.headline.value, label: c.headline.label, title: c.title, source: c.sourceLabel.split(' · ')[0] }));
+const caseCards = caseStudies.slice(0, 3).map(c => ({ slug: c.slug, tag: `${c.category} · ${new Date(c.published + "T00:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" })}`, metric: c.headline.value, label: c.headline.label, title: c.title, source: c.sourceLabel.split(' · ')[0] }));
 
 export function CaseStudyCards() {
   return <section id="evidence" className="section-padding" aria-labelledby="evidence-title">
@@ -305,6 +306,41 @@ export function QuoteRequest() {
     <div className="container-custom quote-layout">
       <div><p className="section-kicker mb-4">Request a Quote</p><h2 id="quote-title" className="section-heading">Request an SEO Quote</h2><p className="mt-5 text-muted-foreground leading-7">Share your website, your goals and your timeline. I&rsquo;ll review your site and reply with a recommended approach for your SEO.</p></div>
       <div className="paper-card p-7 md:p-9"><InquiryForm id="quote-form" /></div>
+    </div>
+  </section>;
+}
+
+// Homepage summary of pricing; the full options and prices live on /services/.
+export function PricingTeaser() {
+  return <section id="pricing" className="section-padding" aria-labelledby="pricing-title">
+    <div className="container-custom pricing-teaser">
+      <div>
+        <p className="section-kicker mb-4">Pricing</p>
+        <h2 id="pricing-title" className="section-heading">SEO Pricing</h2>
+        <p className="mt-5 text-muted-foreground leading-7 max-w-2xl">SEO pricing starts at $300 for a one-time audit. Topical map projects, monthly SEO support and freelance work are quoted by the size of the site and the work it needs.</p>
+      </div>
+      <a href="/services/#work-with-me" className="button-primary">See Services and Pricing <ArrowUpRight size={15}/></a>
+    </div>
+  </section>;
+}
+
+// Latest three blog posts for the homepage; the full list lives on /blog/.
+export function LatestPosts() {
+  const posts = blogPosts.slice(0, 3);
+  if (!posts.length) return null;
+  return <section id="latest-guides" className="section-padding" aria-labelledby="guides-title">
+    <div className="container-custom">
+      <div className="home-section-head"><div><p className="section-kicker mb-4">Blog</p><h2 id="guides-title" className="section-heading">Latest SEO Guides and Research</h2></div><div className="home-section-aside"><p>The latest SEO guides and research, written from client work and Google Search updates.</p><Link to="/blog/" className="project-link inline-flex items-center gap-2 mt-4">View all guides <ArrowUpRight size={15}/></Link></div></div>
+      <ul className="blog-grid">
+        {posts.map(p => <li key={p.slug}>
+          <Link to={`/blog/${p.slug}/`} className="blog-card">
+            <span className="blog-card-meta">{p.category} · {p.readMinutes} min read</span>
+            <h3>{p.title}</h3>
+            <p>{p.excerpt}</p>
+            <span className="blog-card-foot"><span>Read guide</span><ArrowUpRight size={14}/></span>
+          </Link>
+        </li>)}
+      </ul>
     </div>
   </section>;
 }

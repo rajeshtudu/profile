@@ -43,7 +43,7 @@ export default function ContactPage() {
           <a className="contact-line" href={mailto}><Mail size={17} className="text-primary"/> {email}</a>
           <a className="contact-line" href="tel:+9779825672407"><Phone size={17} className="text-primary"/> +977 982-5672407</a>
           <a className="contact-line" href="tel:+9779746228029"><Phone size={17} className="text-primary"/> +977 974-6228029</a>
-          <p className="contact-line"><MapPin size={17} className="text-primary"/> Lalitpur, Nepal · Nepal Time (UTC+5:45)</p>
+          <p className="contact-line"><MapPin size={17} className="text-primary"/> Nepal · Nepal Time (UTC+5:45)</p>
           <p className="contact-line"><Clock size={17} className="text-primary"/> Available 8:00 AM – 12:00 PM, Nepal Time</p>
           <a className="project-link inline-flex items-center gap-2" href={googleBusinessProfileUrl} target="_blank" rel="noopener noreferrer">View my Google Business Profile <ArrowUpRight size={15}/></a>
           <div><p className="section-kicker mb-3">Profiles</p><SocialLinks /></div>

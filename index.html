@@ -34,6 +34,7 @@
     {
       "@context": "https://schema.org",
       "@type": "Person",
+      "@id": "https://rajeshtudu.com.np/#person",
       "name": "Rajesh Tudu",
       "url": "https://rajeshtudu.com.np/",
       "image": "https://rajeshtudu.com.np/rajesh-profile.jpg",
@@ -43,7 +44,7 @@
         "@type": "Organization",
         "name": "Enfity"
       },
-      "email": "mailto:tudurajesh34@gmail.com",
+      "email": "tudurajesh34@gmail.com",
       "telephone": ["+977-9825672407", "+977-9746228029"],
       "sameAs": [
         "https://github.com/rajeshtudu",
@@ -60,7 +61,6 @@
         "Internal linking",
         "Search Engine Optimization",
         "Semantic SEO",
-        "Entity SEO",
         "Search intent research",
         "Topic and entity research",
         "On-page SEO",
@@ -83,8 +83,7 @@
       },
       "address": {
         "@type": "PostalAddress",
-        "addressLocality": "Lalitpur",
-        "addressCountry": "Nepal"
+        "addressCountry": "NP"
       }
     }
     </script>
@@ -94,13 +93,13 @@
     {
       "@context": "https://schema.org",
       "@type": "WebSite",
+      "@id": "https://rajeshtudu.com.np/#website",
       "name": "Rajesh Tudu Portfolio",
       "url": "https://rajeshtudu.com.np/",
-      "description": "Portfolio of Rajesh Tudu, SEO specialist in Lalitpur, Nepal.",
-      "author": {
-        "@type": "Person",
-        "name": "Rajesh Tudu"
-      }
+      "description": "Portfolio of Rajesh Tudu, SEO specialist in Nepal.",
+      "author": { "@id": "https://rajeshtudu.com.np/#person" },
+      "publisher": { "@id": "https://rajeshtudu.com.np/#person" },
+      "inLanguage": "en"
     }
     </script>
 
@@ -109,13 +108,11 @@
     {
       "@context": "https://schema.org",
       "@type": "ProfilePage",
-      "mainEntity": {
-        "@type": "Person",
-        "name": "Rajesh Tudu",
-        "jobTitle": "SEO Specialist",
-        "url": "https://rajeshtudu.com.np/"
-      },
-      "dateModified": "2026-11-19"
+      "@id": "https://rajeshtudu.com.np/#webpage",
+      "url": "https://rajeshtudu.com.np/",
+      "isPartOf": { "@id": "https://rajeshtudu.com.np/#website" },
+      "mainEntity": { "@id": "https://rajeshtudu.com.np/#person" },
+      "dateModified": "2026-12-04"
     }
     </script>
   </head>

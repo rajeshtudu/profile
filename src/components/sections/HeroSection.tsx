@@ -18,13 +18,13 @@ const HeroSection = () => {
         <div className="grid grid-cols-1 lg:grid-cols-[1.2fr_.8fr] gap-12 lg:gap-20 items-center">
           <div className="min-w-0">
             <motion.p initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: .1 }} className="eyebrow mb-7">
-              <span className="status-dot" /> SEO Specialist · Lalitpur, Nepal
+              <span className="status-dot" /> SEO Specialist at Enfity
             </motion.p>
             <motion.h1 initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: .18 }} className="hero-title">
               <em>Semantic SEO Specialist</em> Building Topical Authority With Entity-Based SEO
             </motion.h1>
             <motion.p initial={{ opacity: 0, y: 18 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: .3 }} className="hero-copy mt-7 max-w-xl">
-              I help businesses show up for every search their customers make, in Google and in AI answers. I plan what your site should cover, then fix what holds it back with content, internal links, schema and technical SEO. My work spans 10+ industries and four SEO roles since 2024, with results you can check in the case studies and support from a one-time audit to ongoing work.
+              I help businesses show up for every search their customers make, in Google and in AI answers. I plan what your site should cover, then fix what holds it back with content, internal links, schema and technical SEO. My work spans 10+ industries and four SEO roles since 2024, with results you can check in the case studies support from a one-time audit to ongoing work, and guides on the blog.
             </motion.p>
             <motion.div initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: .4 }} className="flex flex-wrap gap-3 mt-9">
               <Link className="button-primary" to="/case-studies/">View Case Studies <ArrowUpRight size={16} /></Link>

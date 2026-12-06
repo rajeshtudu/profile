@@ -1,0 +1,110 @@
+// Builds ontology.json for rajeshtudu.com.np from the SERP evidence gathered 2026-12-04.
+// Volumes are null: no DataForSEO pull and no GSC property for this site.
+const fs = require('fs');
+const S = 'https://rajeshtudu.com.np';
+const ent = (n, t, s, layer, rel, def, b, al = []) => ({ relevance_layer: s >= 0.75 ? 'Primary' : s >= 0.45 ? 'Secondary' : 'Outer', entity_name: n, entity_type: t, salience: s, ontology_layer: layer, relationship_type: rel, short_definition: def, entity_definition: def, relational_definition: `${n} ${rel.toLowerCase().replace(/_/g, ' ')} Semantic SEO`, aliases: al, primary_bucket: b, secondary_bucket: null });
+const entities = [
+  { ...ent('Semantic SEO', 'Concept', 1, 'central', 'CENTRAL', 'SEO that plans pages around entities, their attributes and the questions searchers ask about them.', 12), relevance_layer: 'Core' },
+  ent('Entity SEO', 'Concept', 0.9, 'child', 'HAS_TYPE', 'Optimising how search engines identify a brand, person or thing as a distinct entity.', 1, ['entity-based SEO']),
+  ent('Topical Authority', 'Concept', 0.9, 'child', 'HAS_OUTCOME', 'How fully and reliably a site covers one topic, as judged by search engines.', 12),
+  ent('Topical Map', 'Method', 0.88, 'child', 'USES_METHOD', 'A planned set of pages and sections covering a topic, built from entities and query patterns.', 3, ['topical mapping']),
+  ent('Knowledge Graph', 'Concept', 0.8, 'child', 'RELATES_TO', "Google's database of entities and the relationships between them.", 12),
+  ent('Knowledge Panel', 'Concept', 0.6, 'grandchild', 'PART_OF', 'The entity box Google shows from the Knowledge Graph.', 12),
+  ent('Schema Markup', 'Standard', 0.78, 'child', 'USES_METHOD', 'Structured data (Schema.org JSON-LD) that states page entities to machines.', 6, ['structured data']),
+  ent('sameAs property', 'Standard', 0.55, 'grandchild', 'PART_OF', 'Schema.org property linking an entity to its other official profiles.', 6),
+  ent('Wikidata', 'Provider', 0.5, 'grandchild', 'RELATES_TO', 'Open knowledge base whose item IDs identify entities.', 8),
+  ent('Search Intent', 'Concept', 0.72, 'child', 'RELATES_TO', 'The task a searcher wants done with a query.', 12, ['user intent']),
+  ent('Query Network', 'Concept', 0.55, 'grandchild', 'PART_OF', 'The set of related queries around one entity.', 12),
+  ent('Source Context', 'Concept', 0.5, 'grandchild', 'PART_OF', 'Who the site is and why it covers the topic; frames what the map includes.', 12),
+  ent('Contextual Coverage', 'Concept', 0.5, 'grandchild', 'PART_OF', 'How completely a page covers the attributes of its entity.', 12),
+  ent('Internal Linking', 'Method', 0.7, 'child', 'USES_METHOD', "Links between a site's own pages that carry topic relationships.", 3),
+  ent('Content Brief', 'Method', 0.55, 'child', 'USES_METHOD', 'A per-page writing plan from the topical map.', 3),
+  ent('Information Gain', 'Concept', 0.6, 'child', 'RELATES_TO', 'What a page adds that the ranking pages do not.', 12),
+  ent('E-E-A-T', 'Concept', 0.6, 'child', 'RELATES_TO', 'Google quality-rater concept: experience, expertise, authoritativeness, trust.', 12),
+  ent('Keyword Cannibalization', 'Problem', 0.55, 'child', 'TARGET_PROBLEM', 'Two pages of one site competing for the same query.', 5),
+  ent('AI Overviews', 'Product', 0.65, 'child', 'RELATES_TO', 'Google Search AI summaries that cite web pages.', 6),
+  ent('AI Mode', 'Product', 0.55, 'child', 'RELATES_TO', 'Google Search conversational AI results.', 6),
+  ent('Query Fan-out', 'Concept', 0.5, 'grandchild', 'PART_OF', 'AI Mode technique of splitting one question into many searches.', 12),
+  ent('Google Core Update', 'Event', 0.55, 'child', 'RELATES_TO', 'A broad change to Google ranking systems.', 11),
+  ent('Google Spam Policies', 'Regulation', 0.5, 'child', 'REGULATED_BY', 'Google rules on scaled content, doorways and other spam.', 9),
+  ent('Google Search Console', 'Tool', 0.5, 'child', 'USES_TOOL', "Google tool reporting a site's search performance and indexing.", 6),
+  ent('SEO Audit', 'Service', 0.62, 'child', 'OFFERS', "A review of a site's technical, content and link state with a fix plan.", 4),
+  ent('SEO Specialist', 'Role', 0.6, 'child', 'PERFORMED_BY', 'The person who plans and runs SEO work.', 7, ['SEO consultant', 'SEO expert']),
+  ent('Python for SEO', 'Tool', 0.35, 'outer', 'USES_TOOL', 'Scripts that automate SEO data work.', 6),
+  ent('ChatGPT for SEO', 'Tool', 0.35, 'outer', 'USES_TOOL', 'Using LLM assistants in SEO tasks.', 6),
+  ent('llms.txt', 'Standard', 0.3, 'outer', 'RELATES_TO', 'Proposed file listing site content for LLMs; Google Search does not use it.', 9),
+];
+// [entity, attribute, value, intent, decision, section, type, title, slug, keyword, serp, diffEntity, lowSim, pattern, mergeInto, note]
+const P = [
+  ['Semantic SEO', 'Services', 'semantic seo services', 'acquisition', 'page', 'Core', 'Landing', 'Semantic SEO Services', '/services/', 'semantic seo services', 'mixed, leaning dedicated', 1, 1, 1, null, 'Live. 3 of 5 results are service pages.'],
+  ['Entity SEO', 'Services', 'entity seo services', 'acquisition', 'heading', 'Core', 'Landing', 'Entity SEO Services', '/services/', 'entity seo services', 'mixed', 1, 0, 1, '/services/', 'H2 on /services/ until demand data shows; SERP mixed.'],
+  ['Topical Map', 'Services', 'topical map seo service', 'acquisition', 'page', 'Core', 'Landing', 'Topical Map Service', '/services/topical-map/', 'topical map service', 'dedicated (marketplace)', 1, 1, 1, null, 'Fiverr gigs fill the SERP; a personal service page with a worked example competes. Best-fit offer.'],
+  ['SEO Audit', 'Services', 'seo audit service', 'acquisition', 'page', 'Core', 'Landing', 'SEO Audit Service', '/services/seo-audit/', 'seo audit service', 'dedicated', 1, 1, 1, null, 'Dedicated agency pages in top 5.'],
+  ['SEO Audit', 'Scope', 'what does an seo audit include', 'taxonomy', 'heading', 'Core', 'Landing', 'What an SEO Audit Includes', '/services/seo-audit/', 'what does an seo audit include', 'parent', 0, 0, 1, '/services/seo-audit/', 'SERP parent: section on the audit page.'],
+  ['SEO Audit', 'Cost', 'seo audit cost', 'cost', 'page', 'Core', 'Blog', 'How Much Does an SEO Audit Cost?', '/blog/seo-audit-cost/', 'seo audit cost', 'dedicated', 1, 1, 1, null, '4 of 5 exact-match cost pages. Needs confirmed prices.'],
+  ['Semantic SEO', 'Cost', 'seo pricing', 'cost', 'page', 'Core', 'Blog', 'How Much Does SEO Cost?', '/blog/seo-pricing/', 'seo pricing', 'dedicated', 1, 1, 1, null, 'Needs the user to confirm prices before writing.'],
+  ['Semantic SEO', 'Services', 'monthly seo services', 'acquisition', 'heading', 'Core', 'Landing', 'Ongoing SEO Support', '/services/', 'monthly seo services', 'dedicated', 1, 0, 1, '/services/', 'H2 until there is client proof for a retainer page.'],
+  ['Content Brief', 'Services', 'content brief service', 'acquisition', 'heading', 'Core', 'Landing', 'Content Briefs', '/services/topical-map/', 'content brief service', 'mixed', 1, 0, 1, '/services/topical-map/', 'Section of the topical map service.'],
+  ['Schema Markup', 'Services', 'schema markup service', 'acquisition', 'heading', 'Core', 'Landing', 'Schema Markup', '/services/', 'schema markup services', 'mixed (ambiguous)', 1, 0, 1, '/services/', 'Ambiguous SERP (schema.org Service type).'],
+  ['SEO Specialist', 'Providers', 'seo specialist in nepal', 'acquisition', 'page', 'Core', 'Landing', 'SEO Specialist in Nepal', '/', 'seo specialist in nepal', 'dedicated (profiles)', 1, 1, 1, null, 'Live: homepage + About. Named-person profiles win this SERP.'],
+  ['SEO Specialist', 'Providers', 'freelance seo consultant', 'acquisition', 'heading', 'Core', 'Landing', 'Freelance & Remote SEO', '/services/', 'freelance seo consultant', 'dedicated (marketplace)', 1, 0, 1, '/services/', 'H2 on services; marketplace SERP.'],
+  ['SEO Specialist', 'Comparison', 'freelance seo vs agency', 'comparison', 'page', 'Core', 'Blog', 'Freelance SEO vs Agency', '/blog/freelance-seo-vs-agency/', 'freelance seo vs agency', 'dedicated', 1, 1, 1, null, 'Decision post linking to /services/.'],
+  ['SEO Specialist', 'Selection', 'hire seo specialist', 'selection', 'page', 'Core', 'Blog', 'How to Hire an SEO Specialist', '/blog/how-to-hire-an-seo-specialist/', 'hire seo specialist', 'mixed', 1, 1, 1, null, 'Hiring guides rank alongside marketplaces.'],
+  ['Semantic SEO', 'Definition', 'what is semantic seo', 'identity', 'page', 'Outer', 'Blog', 'What Is Semantic SEO?', '/blog/what-is-semantic-seo/', 'semantic seo', 'dedicated', 1, 1, 1, null, 'Live.'],
+  ['Entity SEO', 'Definition', 'what is entity seo', 'identity', 'page', 'Outer', 'Blog', 'Entity SEO', '/blog/entity-seo/', 'entity seo', 'dedicated', 1, 1, 1, null, 'Live.'],
+  ['Topical Authority', 'Definition', 'what is topical authority', 'identity', 'page', 'Outer', 'Blog', 'What Is Topical Authority?', '/blog/what-is-topical-authority/', 'topical authority', 'dedicated', 1, 1, 1, null, 'Live.'],
+  ['Topical Map', 'Method', 'how to create a topical map', 'operation', 'page', 'Outer', 'Blog', 'How to Create a Topical Map', '/blog/how-to-create-a-topical-map/', 'topical map seo', 'dedicated', 1, 1, 1, null, 'Live. Bare "topical map" returns geography; keep "SEO" in titles.'],
+  ['Topical Map', 'Template', 'topical map template', 'acquisition', 'heading', 'Outer', 'Blog', 'Topical Map Template', '/blog/how-to-create-a-topical-map/', 'topical map template seo', 'parent', 0, 0, 1, '/blog/how-to-create-a-topical-map/', 'Templates sit inside how-to guides.'],
+  ['Topical Map', 'Example', 'topical map example', 'taxonomy', 'heading', 'Outer', 'Blog', 'Topical Map Example', '/blog/how-to-create-a-topical-map/', 'topical map example seo', 'parent', 0, 0, 1, '/blog/how-to-create-a-topical-map/', 'Add this site\'s own map as the worked example (information gain).'],
+  ['Knowledge Graph', 'Definition', 'knowledge graph seo', 'identity', 'page', 'Outer', 'Blog', 'Knowledge Graph SEO', '/blog/knowledge-graph-seo/', 'knowledge graph seo', 'dedicated', 1, 1, 1, null, ''],
+  ['Knowledge Panel', 'Acquisition', 'get a google knowledge panel', 'acquisition', 'page', 'Outer', 'Blog', 'How to Get a Google Knowledge Panel', '/blog/google-knowledge-panel/', 'google knowledge panel', 'dedicated', 1, 1, 1, null, 'Document your own entity work as proof.'],
+  ['Schema Markup', 'Definition', 'schema markup for seo', 'identity', 'page', 'Outer', 'Blog', 'Schema Markup for SEO', '/blog/schema-markup-for-seo/', 'schema markup for seo', 'dedicated', 1, 1, 1, null, ''],
+  ['sameAs property', 'Operation', 'sameas schema', 'operation', 'page', 'Outer', 'Blog', 'sameAs Schema for Entity SEO', '/blog/sameas-schema/', 'sameas schema', 'dedicated (docs only)', 1, 1, 1, null, 'Gap: the SERP is documentation with few SEO guides.'],
+  ['Wikidata', 'Value', 'wikidata seo', 'value', 'heading', 'Outer', 'Blog', 'Wikidata for SEO', '/blog/entity-seo/', 'wikidata seo', 'mixed', 1, 0, 1, '/blog/entity-seo/', 'H2 in the Entity SEO post.'],
+  ['Search Intent', 'Definition', 'what is search intent', 'identity', 'page', 'Outer', 'Blog', 'What Is Search Intent?', '/blog/search-intent/', 'search intent', 'dedicated', 1, 1, 1, null, ''],
+  ['Query Network', 'Definition', 'query network seo', 'identity', 'heading', 'Outer', 'Blog', 'Query Networks', '/blog/what-is-semantic-seo/', 'query network seo', 'mixed (thin)', 1, 0, 1, '/blog/what-is-semantic-seo/', 'Thin SERP; section until GSC shows demand.'],
+  ['Source Context', 'Definition', 'source context seo', 'identity', 'heading', 'Outer', 'Blog', 'Source Context', '/blog/how-to-create-a-topical-map/', 'source context seo', 'mixed (thin)', 1, 0, 1, '/blog/how-to-create-a-topical-map/', 'Section.'],
+  ['Contextual Coverage', 'Definition', 'contextual coverage seo', 'identity', 'heading', 'Outer', 'Blog', 'Contextual Coverage', '/blog/what-is-topical-authority/', 'contextual coverage seo', 'mixed', 1, 0, 1, '/blog/what-is-topical-authority/', 'Section.'],
+  ['Content Brief', 'Operation', 'semantic content brief', 'operation', 'heading', 'Outer', 'Blog', 'Semantic Content Briefs', '/blog/how-to-create-a-topical-map/', 'semantic content brief', 'parent', 0, 0, 1, '/blog/how-to-create-a-topical-map/', 'SERP parent.'],
+  ['Internal Linking', 'Operation', 'internal linking for seo', 'operation', 'page', 'Outer', 'Blog', 'Internal Linking for SEO', '/blog/internal-linking-for-seo/', 'internal linking for seo', 'dedicated', 1, 1, 1, null, ''],
+  ['Information Gain', 'Definition', 'information gain seo', 'identity', 'page', 'Outer', 'Blog', 'Information Gain in SEO', '/blog/information-gain-seo/', 'information gain seo', 'dedicated', 1, 1, 1, null, ''],
+  ['E-E-A-T', 'Definition', 'what is e-e-a-t', 'identity', 'page', 'Outer', 'Blog', 'What Is E-E-A-T?', '/blog/e-e-a-t/', 'e-e-a-t', 'dedicated', 1, 1, 1, null, ''],
+  ['Keyword Cannibalization', 'Remediation', 'fix keyword cannibalization', 'remediation', 'page', 'Outer', 'Blog', 'Keyword Cannibalization: How to Find and Fix It', '/blog/keyword-cannibalization/', 'keyword cannibalization', 'dedicated', 1, 1, 1, null, ''],
+  ['AI Overviews', 'Value', 'ai overviews seo', 'value', 'page', 'Outer', 'Blog', 'AI Overviews and SEO', '/blog/ai-overviews-seo/', 'ai overviews seo', 'dedicated', 1, 1, 1, null, ''],
+  ['AI Overviews', 'Diagnosis', 'not showing in ai overviews', 'diagnosis', 'heading', 'Outer', 'Blog', 'Why a Site Is Not in AI Overviews', '/blog/ai-overviews-seo/', 'not showing in ai overviews', 'dedicated', 1, 0, 1, '/blog/ai-overviews-seo/', 'High overlap with parent; split later if GSC shows the query.'],
+  ['AI Mode', 'Operation', 'ai mode seo', 'operation', 'page', 'Outer', 'Blog', 'AI Mode SEO', '/blog/ai-mode-seo/', 'ai mode seo', 'dedicated', 1, 1, 1, null, ''],
+  ['Query Fan-out', 'Mechanism', 'query fan-out', 'mechanism', 'heading', 'Outer', 'Blog', 'Query Fan-out', '/blog/ai-mode-seo/', 'query fan-out', 'mixed', 1, 0, 1, '/blog/ai-mode-seo/', 'Section of the AI Mode post.'],
+  ['Google Core Update', 'Evidence', 'google core update', 'evidence', 'page', 'Outer', 'Blog', 'Where Google Search Is Heading', '/blog/where-google-search-is-heading/', 'google core update', 'dedicated', 1, 1, 1, null, 'Live (updates research post).'],
+  ['Google Core Update', 'Remediation', 'traffic drop after core update', 'remediation', 'page', 'Outer', 'Blog', 'Traffic Drop After a Google Core Update', '/blog/traffic-drop-after-core-update/', 'traffic drop after google core update', 'mixed', 1, 1, 1, null, 'Recovery task differs from the news post.'],
+  ['Google Spam Policies', 'Governance', 'google spam policies', 'governance', 'page', 'Outer', 'Blog', 'Google Spam Policies and Topical Maps', '/blog/google-spam-policies/', 'google spam policies', 'dedicated', 1, 1, 1, null, 'Angle: scaled content and doorways in templated maps.'],
+  ['Google Search Console', 'Diagnosis', 'page indexed but not ranking', 'diagnosis', 'page', 'Outer', 'Blog', 'Indexed but Not Ranking', '/blog/indexed-but-not-ranking/', 'page indexed but not ranking', 'mixed', 1, 1, 1, null, ''],
+  ['Google Search Console', 'Operation', 'google search console for seo', 'operation', 'dropped', null, null, '', '', 'google search console for seo', 'dedicated (Google docs)', 1, 1, 1, null, 'Google owns the top slots; weak fit.'],
+  ['Python for SEO', 'Operation', 'python for seo', 'operation', 'dropped', null, null, '', '', 'python for seo', 'dedicated', 1, 1, 1, null, 'Off positioning; revisit later.'],
+  ['ChatGPT for SEO', 'Operation', 'chatgpt for seo', 'operation', 'dropped', null, null, '', '', 'chatgpt for seo', 'dedicated', 1, 1, 1, null, 'Generic tooling topic; dilutes focus.'],
+  ['llms.txt', 'Value', 'llms.txt', 'value', 'heading', 'Outer', 'Blog', 'llms.txt', '/blog/ai-overviews-seo/', 'llms.txt', 'dedicated', 0, 0, 1, '/blog/ai-overviews-seo/', 'Google Search does not use it; a short H2 saying so.'],
+  ['Schema Markup', 'Tools', 'schema markup generator', 'selection', 'dropped', null, null, '', '', 'schema markup generator', 'dedicated (tools)', 1, 1, 1, null, 'Tool SERP; only if a generator tool ships.'],
+  ['SEO Specialist', 'Location', 'seo for small business nepal', 'value', 'dropped', null, null, '', '', 'seo for small business nepal', 'mixed', 1, 0, 1, null, 'Agency directories; homepage covers it.'],
+];
+const pages = P.map(([e, a, v, intent, decision, section, type, title, slug, kw, serp, d, l, p, merge, note]) => ({ entity: e, attribute: a, value: v, template_id: '', intent, decision, merge_into: merge ? S + merge : null, section, page_type: type, title, slug: slug ? S + slug : '', primary_keyword: kw, sv: null, kd: null, query_augmentation: '', qdp: { volume: null, different_entity: !!d, low_similarity: !!l, pattern: !!p, score: d + l + p, serp_verdict: serp }, note: (note.startsWith('Live') ? '[LIVE] ' : '') + note }));
+const keywords = P.map(r => ({ entity_name: r[0], kind: r[1], relevance_layer: '', salience: null, primary_kw: true, keyword: r[9], volume: null, kd: null, cpc: null, intent: r[3], trend: '', kw_type: r[6] || '' }));
+const templates = [
+  { template_id: 'identity.what_is', intent: 'identity', scope: 'entity', match: 'what is', query_pattern: 'what is {V}', title: 'What Is {V}?', derived_from: { attribute: 'Definition', base_value: 'semantic seo', member_count: 6, top_member: 'what is semantic seo', top_member_sv: null } },
+  { template_id: 'acquisition.services', intent: 'acquisition', scope: 'value', match: 'services|service|agency', query_pattern: '{V} services', title: '{V} Services', derived_from: { attribute: 'Services', base_value: 'semantic seo', member_count: 5, top_member: 'semantic seo services', top_member_sv: null } },
+  { template_id: 'cost.how_much', intent: 'cost', scope: 'value', match: 'cost|pricing', query_pattern: 'how much does {V} cost', title: 'How Much Does {V} Cost?', derived_from: { attribute: 'Cost', base_value: 'seo audit', member_count: 6, top_member: 'how much does an seo audit cost', top_member_sv: null } },
+  { template_id: 'operation.for_seo', intent: 'operation', scope: 'value', match: 'for seo|how to', query_pattern: '{V} for seo', title: '{V} for SEO', derived_from: { attribute: 'Operation', base_value: 'internal linking', member_count: 5, top_member: 'internal linking for seo', top_member_sv: null } },
+  { template_id: 'diagnosis.why_not', intent: 'diagnosis', scope: 'value', match: 'not|why', query_pattern: 'why is my site not {V}', title: 'Why a Site Is Not {V}', derived_from: { attribute: 'Diagnosis', base_value: 'ai overviews', member_count: 6, top_member: 'why is my content not appearing in google ai overviews', top_member_sv: null } },
+];
+const review = [
+  { entity: 'Topical Map', attribute: '', value: 'topical map', disposition: 'NOISE', intent: 'identity', keyword: 'topical map', route: 'hold', reason: 'Bare term returns topographic maps; use "topical map seo".' },
+  { entity: 'Schema Markup', attribute: '', value: 'schema markup service', disposition: 'NOISE', intent: 'acquisition', keyword: 'schema markup service', route: 'hold', reason: 'Results are about the schema.org Service type.' },
+  { entity: 'Source Context', attribute: '', value: 'source context seo', disposition: 'UNMATCHED_CLEAN', intent: 'identity', keyword: 'source context seo', route: 'hold', reason: 'Thin SERP; recheck with GSC.' },
+];
+const out = {
+  central_entity: { name: 'Semantic SEO', type: 'Concept', domain: S, definition: 'SEO that plans pages around entities, their attributes and searcher questions.', aliases: ['entity-based SEO'] },
+  niche_context: { entity_scope: 'Personal SEO specialist site (Rajesh Tudu)', market: 'B2B', segment: 'commercial', geography: 'US / English; Nepal for location queries', buyer_sophistication: 'Business owners and marketing leads hiring SEO help' },
+  summary: 'SERP-only run (WebSearch, 2026-12-04). Volumes are null: no DataForSEO pull and no Search Console property for rajeshtudu.com.np on the available account. QDP is scored on rules 2-4; rule 1 (volume) is undecided everywhere, so every decision is provisional until demand data exists.',
+  entities, attributes: [], templates, applicability: [], keywords, pages, review,
+};
+fs.writeFileSync(__dirname + '/ontology.json', JSON.stringify(out, null, 1));
+const c = k => pages.filter(p => p.decision === k).length;
+console.log('page', c('page'), 'heading', c('heading'), 'dropped', c('dropped'), 'live', pages.filter(p => p.note.startsWith('[LIVE]')).length);

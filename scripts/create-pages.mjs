@@ -5,7 +5,9 @@ import { pathToFileURL } from 'node:url';
 const outDir = path.resolve('dist');
 const site = 'https://rajeshtudu.com.np';
 const pages = [
-  { route: 'about', title: 'About Rajesh Tudu | SEO Specialist in Lalitpur', description: 'Rajesh Tudu plans client websites around entities and topical maps, with work across e-commerce, SaaS, health, insurance, B2B and more.' },
+  { route: 'about', title: 'About Rajesh Tudu | SEO Specialist in Nepal', description: 'Rajesh Tudu plans client websites around entities and topical maps, with work across e-commerce, SaaS, health, insurance, B2B and more.' },
+  { route: 'services/seo-audit', title: 'SEO Audit | Rajesh Tudu', description: 'SEO audit service from Rajesh Tudu: indexing, technical health, relevance, topic coverage, links and entity signals, with a prioritized fix plan. From $300.' },
+  { route: 'services/topical-map', title: 'Topical Map | Rajesh Tudu', description: 'Topical map service from Rajesh Tudu: entity research, a page plan, content briefs, internal links and schema for your site. From $600.' },
   { route: 'services', title: 'Semantic SEO Services | Rajesh Tudu', description: 'SEO services built on entity research and topical maps: audits, internal linking, schema, content and technical SEO.' },
   { route: 'case-studies', title: 'SEO Case Studies | Rajesh Tudu', description: 'SEO case studies from real client work, showing changes in organic traffic, search visibility, leads and sales, with the data source behind every figure.' },
   { route: 'privacy', title: 'Privacy Policy | Rajesh Tudu', description: 'How rajeshtudu.com.np uses Google Analytics data and email you send, and how to opt out or ask for your email correspondence to be deleted.' },
@@ -13,6 +15,9 @@ const pages = [
 ];
 
 const caseStudies = JSON.parse(await readFile(path.resolve('src/data/caseStudies.json'), 'utf8'));
+const blogPosts = JSON.parse(await readFile(path.resolve('src/data/blogPosts.json'), 'utf8'));
+pages.push({ route: 'blog', title: 'SEO Blog | Rajesh Tudu', description: 'SEO guides and research from client work and Google Search updates, written in plain language with examples you can apply to your own site.' });
+pages.push(...blogPosts.map(p => ({ route: `blog/${p.slug}`, title: p.seoTitle, description: p.seoDescription })));
 pages.push(...caseStudies.map(c => ({ route: `case-studies/${c.slug}`, title: c.seoTitle, description: c.seoDescription })));
 
 const escapeHtml = (value) => value.replaceAll('&', '&amp;').replaceAll('"', '&quot;').replaceAll('<', '&lt;').replaceAll('>', '&gt;');
@@ -25,7 +30,7 @@ dom.window.matchMedia ??= () => ({ matches: false, addListener() {}, removeListe
 for (const key of ['window', 'document', 'navigator', 'localStorage', 'HTMLElement', 'Node', 'getComputedStyle', 'matchMedia']) {
   Object.defineProperty(globalThis, key, { value: dom.window[key], configurable: true, writable: true });
 }
-const { render } = await import(pathToFileURL(path.resolve('dist-ssr/entry-server.js')).href);
+const { render, buildPageGraph } = await import(pathToFileURL(path.resolve('dist-ssr/entry-server.js')).href);
 const prerender = (html, url) => html.replace('<div id="root"></div>', `<div id="root">${render(url)}</div>`);
 await writeFile(path.join(outDir, 'index.html'), prerender(template, '/'));
 for (const page of pages) {
@@ -33,14 +38,8 @@ for (const page of pages) {
   const relativeRoot = '../'.repeat(page.route.split('/').length);
   await mkdir(path.dirname(destination), { recursive: true });
   const canonical = `${site}/${page.route}/`;
-  const pageSchema = JSON.stringify({
-    '@context': 'https://schema.org',
-    '@type': 'WebPage',
-    name: page.title,
-    description: page.description,
-    url: canonical,
-    isPartOf: { '@type': 'WebSite', name: 'Rajesh Tudu Portfolio', url: `${site}/` },
-  }).replaceAll('<', '\\u003c');
+  const graph = buildPageGraph(`/${page.route}/`, page.title, page.description);
+  const pageSchema = graph ? JSON.stringify(graph).replaceAll('<', '\\u003c') : '';
   const html = template
     .replace(/<title>[^<]*<\/title>/, `<title>${escapeHtml(page.title)}</title>`)
     .replace(/<meta name="description" content="[^"]*"\s*\/>/, `<meta name="description" content="${escapeHtml(page.description)}" />`)
@@ -55,7 +54,7 @@ for (const page of pages) {
     .replaceAll('href="./favicon-rt-v2.svg?v=3"', `href="${relativeRoot}favicon-rt-v2.svg?v=3"`)
     .replaceAll('href="./favicon.ico"', `href="${relativeRoot}favicon.ico"`)
     .replaceAll('href="./apple-touch-icon.png"', `href="${relativeRoot}apple-touch-icon.png"`)
-    .replace('</head>', `  <script type="application/ld+json" data-page-schema="true">${pageSchema}</script>\n  </head>`);
+    .replace('</head>', pageSchema ? `  <script type="application/ld+json" data-page-schema="true">${pageSchema}</script>\n  </head>` : '</head>');
   await writeFile(destination, prerender(html, `/${page.route}/`));
 }
 
@@ -98,7 +97,7 @@ let sitemap = await readFile(sitemapPath, 'utf8');
 const today = new Date().toISOString().slice(0, 10);
 const missing = pages.map(p => `${site}/${p.route}/`).filter(u => !sitemap.includes(`<loc>${u}</loc>`));
 if (missing.length) {
-  sitemap = sitemap.replace('</urlset>', missing.map(u => `  <url><loc>${u}</loc><lastmod>${today}</lastmod></url>`).join('\n') + '\n</urlset>');
+  sitemap = sitemap.replace('</urlset>', missing.map(u => { const post = blogPosts.find(p => u === `${site}/blog/${p.slug}/`); return `  <url><loc>${u}</loc><lastmod>${post ? (post.updated ?? post.date) : today}</lastmod></url>`; }).join('\n') + '\n</urlset>');
   await writeFile(sitemapPath, sitemap);
 }
 console.log(`Sitemap: added ${missing.length} new URL(s).`);

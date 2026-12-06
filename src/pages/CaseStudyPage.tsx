@@ -2,6 +2,7 @@ import { Link, Navigate, useParams } from 'react-router-dom';
 import { ArrowLeft, ArrowUpRight } from 'lucide-react';
 import PageFrame from '@/components/PageFrame';
 import { caseStudies, getCaseStudy } from '@/data/caseStudies';
+import ResultsChart from '@/components/ResultsChart';
 import { ClosingCta } from '@/components/sections/HomeSpecialistSections';
 
 const publicBase = typeof window !== 'undefined' && (window.location.pathname === '/profile' || window.location.pathname.startsWith('/profile/')) ? '/profile' : '';
@@ -23,6 +24,7 @@ export default function CaseStudyPage() {
     intro={study.intro}
     actions={[{ label: 'Discuss a Similar Project', href: '/contact/', primary: true }, { label: 'All Case Studies', href: '/case-studies/' }]}
     next={false}
+    parent={{ label: 'Case Studies', href: '/case-studies/' }}
   >
     <section className="cs-metric-band" aria-label="Reported measures">
       <div className="container-custom">
@@ -45,6 +47,7 @@ export default function CaseStudyPage() {
             <h2>What Was Done</h2>
             <ul className="cs-checklist">{study.reviewed.map(item => <li key={item}>{item}</li>)}</ul>
           </section>
+          <ResultsChart metrics={study.metrics} period={study.period}/>
           {image && <figure className="cs-figure">
             <img src={image} alt={study.imageAlt} width={1200} height={900} loading="lazy" />
             <figcaption>Anonymized report snapshot. The reporting period is listed beside the article.</figcaption>
@@ -59,6 +62,7 @@ export default function CaseStudyPage() {
 
         <aside className="cs-sidebar" aria-label="Case study facts">
           <dl>
+            <div><dt>Published</dt><dd><time dateTime={study.published}>{new Date(study.published + "T00:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" })}</time></dd></div>
             <div><dt>Project type</dt><dd>{study.type}</dd></div>
             <div><dt>Reporting period</dt><dd>{study.period}</dd></div>
             <div><dt>Data source</dt><dd>{study.source}</dd></div>

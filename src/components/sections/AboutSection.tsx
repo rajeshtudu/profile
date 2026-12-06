@@ -6,7 +6,7 @@ const AboutSection = () => <section id="about" className="section-padding">
     <ScrollReveal><div><p className="section-kicker mb-5">01 — My journey</p><h2 className="section-heading">From keyword research to a wider SEO view</h2>
       <div className="mt-9 flex flex-col gap-4 text-sm text-muted-foreground">
         <span className="flex gap-3 items-center"><Briefcase size={16} className="text-primary"/> SEO Specialist at Enfity</span>
-        <span className="flex gap-3 items-center"><MapPin size={16} className="text-primary"/> Lalitpur, Nepal</span>
+        <span className="flex gap-3 items-center"><MapPin size={16} className="text-primary"/> Nepal</span>
         <span className="flex gap-3 items-center"><GraduationCap size={16} className="text-primary"/> Broadway Infosys</span>
       </div>
     </div></ScrollReveal>

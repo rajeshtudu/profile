@@ -1,0 +1,1665 @@
+[
+  {
+    "slug": "what-is-semantic-seo",
+    "date": "2026-12-01",
+    "category": "Semantic SEO",
+    "title": "What Is Semantic SEO? Definition, How It Works and a 5-Step Method",
+    "seoTitle": "What Is Semantic SEO? Definition and a 5-Step Method",
+    "seoDescription": "Semantic SEO plans content around topics, entities and questions instead of single keywords. See how it works, its six core elements and a 5-step method.",
+    "excerpt": "Semantic SEO plans a site around topics, entities and the questions people ask. Here is how it works, how it differs from keyword SEO, and a 5-step method.",
+    "intro": "Semantic SEO is the practice of building a site around topics, entities and the questions people ask, so search engines understand what each page means rather than matching single keywords. Search engines read that meaning through entities, attributes and relationships, which changes how pages are planned compared with keyword SEO and matters more as AI answers draw on well-structured sources. The work rests on six core elements and a five-step method, shows up in client data on visibility and sales, overlaps with entity SEO, and needs outside help mainly on complex sites.",
+    "blocks": [
+      {
+        "type": "h2",
+        "text": "How Does Semantic Search Understand Meaning?"
+      },
+      {
+        "type": "p",
+        "text": "Semantic search understands meaning by identifying the entities in a query and a page, the attributes those entities have, and the relationships between them. Three building blocks do most of the work:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "**Entities:** the people, places, products and concepts a page is about, such as a brand, a city or a service.",
+          "**Attributes:** the properties of an entity, such as a service's price, location or duration.",
+          "**Relationships:** how entities connect, such as a business that offers a service in a city."
+        ]
+      },
+      {
+        "type": "figure",
+        "diagram": "triple",
+        "alt": "A bakery entity offers a wedding cake entity; the bakery is located in Kathmandu and the cake has price, size and lead-time attributes.",
+        "caption": "Entities, attributes and relationships: how semantic search reads a page."
+      },
+      {
+        "type": "p",
+        "text": "Google introduced its Knowledge Graph in 2012 to understand [things, not strings](https://blog.google/products/search/introducing-knowledge-graph-things-not/), storing entities and the connections between them. A page that names its entities clearly gives search engines more to connect."
+      },
+      {
+        "type": "h2",
+        "text": "What Is the Difference Between Semantic SEO and Keyword SEO?"
+      },
+      {
+        "type": "p",
+        "text": "Semantic SEO targets topics and the intent behind them, whereas keyword SEO targets individual search phrases. The difference shows in four places:"
+      },
+      {
+        "type": "table",
+        "head": [
+          "",
+          "Keyword SEO",
+          "Semantic SEO"
+        ],
+        "rows": [
+          [
+            "Unit of planning",
+            "A single keyword",
+            "A topic, its entities and its questions"
+          ],
+          [
+            "Page scope",
+            "One page per keyword variant",
+            "One page per search intent"
+          ],
+          [
+            "Internal links",
+            "Added after writing",
+            "Planned with the topic structure"
+          ],
+          [
+            "Success measure",
+            "Ranking for a phrase",
+            "Visibility across the whole topic"
+          ]
+        ]
+      },
+      {
+        "type": "figure",
+        "diagram": "keyword-vs-semantic",
+        "alt": "Keyword SEO maps three keyword variants to three separate pages, while semantic SEO treats SEO audit as one entity with cost, checklist, process and tools as its attributes.",
+        "caption": "Keyword SEO builds one page per keyword; semantic SEO builds around one entity and its attributes."
+      },
+      {
+        "type": "p",
+        "text": "Keyword research still has a place in semantic SEO, as one input to the topic plan rather than the plan itself."
+      },
+      {
+        "type": "h2",
+        "text": "Why Does Semantic SEO Matter?"
+      },
+      {
+        "type": "p",
+        "text": "Semantic SEO matters for four reasons:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "**Intent matching:** a page built around a question answers it directly, which helps it match what searchers want.",
+          "**Topical authority:** a site that covers its subject completely and links it logically is easier to treat as a reliable source.",
+          "**AI answers:** clear entities and direct answers make pages easier for AI Overviews and assistants to quote.",
+          "**Fewer thin pages:** one page per intent replaces near-duplicate keyword pages that compete with each other."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Topical authority is the outcome most sites are after, and the [guide to topical authority](/blog/what-is-topical-authority/) explains how it is built and measured."
+      },
+      {
+        "type": "h2",
+        "text": "What Are the 6 Core Elements of Semantic SEO?"
+      },
+      {
+        "type": "p",
+        "text": "The six core elements of semantic SEO are entities, a topical map, a query network, contextual internal links, structured data and direct-answer content:"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "**Entities:** the business, its products and its concepts, named clearly and consistently.",
+          "**Topical map:** a plan of every page the subject needs and how the pages connect.",
+          "**Query network:** related searches grouped by intent, so each group gets one page.",
+          "**Contextual internal links:** links placed where two topics meet, inside the relevant section.",
+          "**Structured data:** markup that states entities with the [Schema.org vocabulary](https://schema.org/), so their type and details are explicit.",
+          "**Direct-answer content:** sections that open with the direct answer to their heading."
+        ]
+      },
+      {
+        "type": "figure",
+        "diagram": "six-elements",
+        "alt": "Six elements around semantic SEO: entities, topical map, query network, contextual links, structured data and direct answers.",
+        "caption": "The six core elements of semantic SEO work together on one site."
+      },
+      {
+        "type": "h2",
+        "text": "How Do You Do Semantic SEO in 5 Steps?"
+      },
+      {
+        "type": "p",
+        "text": "Semantic SEO is done in five steps, from understanding the business to measuring results. The steps below are the method I use on client sites, a practitioner method rather than a process Google has published:"
+      },
+      {
+        "type": "h3",
+        "text": "1. Define the Central Entity and Source Context"
+      },
+      {
+        "type": "p",
+        "text": "The central entity and source context define what the business is, how it earns and what it should be known for. Together they set the border of the topic, so every later page stays relevant to the business."
+      },
+      {
+        "type": "h3",
+        "text": "2. Map and Filter the Query Network"
+      },
+      {
+        "type": "p",
+        "text": "The query network collects the searches around the topic from Search Console, search results and competitors, groups them by intent, and keeps only the ones that matter to the business."
+      },
+      {
+        "type": "h3",
+        "text": "3. Build the Core and Outer Sections"
+      },
+      {
+        "type": "p",
+        "text": "The core section covers what the business sells in depth; the outer section covers related questions that support it. Each intent gets one page or one section."
+      },
+      {
+        "type": "h3",
+        "text": "4. Write Briefs and Publish"
+      },
+      {
+        "type": "p",
+        "text": "Every page gets a brief with its headings, answers and links. The most important pages go live ahead of the rest, linked together and marked up with schema."
+      },
+      {
+        "type": "h3",
+        "text": "5. Measure, Expand and Consolidate"
+      },
+      {
+        "type": "p",
+        "text": "Search Console shows which sections gained visibility. The plan then grows into the next gap, and pages that compete for the same search are merged."
+      },
+      {
+        "type": "p",
+        "text": "The [step-by-step guide to creating a topical map](/blog/how-to-create-a-topical-map/) covers each step in more detail."
+      },
+      {
+        "type": "h2",
+        "text": "What Results Does Semantic SEO Produce?"
+      },
+      {
+        "type": "p",
+        "text": "Semantic SEO results show up as wider search visibility, more clicks to the pages that matter, and more leads or sales, though the timing depends on the site and its competition. Three anonymized client reviews show the kind of movement to look for:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "An e-commerce site gained 31% more search impressions across two comparable periods in 2025, with product and collection pages gaining clicks.",
+          "A home-services site saw the pages that received SEO work grow impressions by 24.26% in one month, ahead of the site overall.",
+          "An e-commerce store reported a 45% rise in organic sales alongside higher clicks and impressions between June 2024 and January 2025."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Each result names its data source and period in the [SEO case studies](/case-studies/), and none of them claims that one change caused the movement."
+      },
+      {
+        "type": "h2",
+        "text": "Is Semantic SEO the Same as Entity SEO?"
+      },
+      {
+        "type": "p",
+        "text": "No. Entity SEO is one part of semantic SEO: it makes the brand and its entities recognizable, while semantic SEO covers the whole topic, its questions and its page structure. The [entity SEO guide](/blog/entity-seo/) explains how a brand gets recognized by Google and AI answers."
+      },
+      {
+        "type": "h2",
+        "text": "When Should You Get Help With Semantic SEO?"
+      },
+      {
+        "type": "p",
+        "text": "Semantic SEO pays off most when a site covers a complex subject, sells many products or services, or competes with larger brands, because a planned topic structure avoids rewriting pages later. My [semantic SEO services](/services/) begin with a review of the site and its search data."
+      },
+      {
+        "type": "h2",
+        "text": "Semantic SEO FAQs"
+      },
+      {
+        "type": "h3",
+        "text": "Is semantic SEO still relevant with AI search?"
+      },
+      {
+        "type": "p",
+        "text": "Yes. AI answers often draw on pages that state facts clearly and cover a topic well, which is what semantic SEO builds."
+      },
+      {
+        "type": "h3",
+        "text": "Does schema markup count as semantic SEO?"
+      },
+      {
+        "type": "p",
+        "text": "Yes, as one element. Google describes structured data as a way to give [explicit clues about the meaning of a page](https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data) and to qualify for rich results, so it supports the content rather than replacing it."
+      },
+      {
+        "type": "h3",
+        "text": "Can small businesses use semantic SEO?"
+      },
+      {
+        "type": "p",
+        "text": "Yes. A small business usually has a narrow topic, which makes its topic plan smaller and faster to build."
+      }
+    ],
+    "readMinutes": 5,
+    "updated": "2026-12-01"
+  },
+  {
+    "slug": "what-is-topical-authority",
+    "date": "2026-12-01",
+    "category": "Topical Authority",
+    "title": "What Is Topical Authority? Definition, Measurement and a 5-Step Build",
+    "seoTitle": "What Is Topical Authority? How It Is Measured and Built",
+    "seoDescription": "Topical authority is the trust a site earns by covering one subject completely. See what Google has said, how it differs from domain authority, and how to build it.",
+    "excerpt": "Topical authority is the trust a site earns by covering one subject completely. What Google has said, how to measure it, and how to build it in five steps.",
+    "intro": "Topical authority is the trust a site earns by covering one subject completely and reliably, so search engines and AI answers treat it as a dependable source on that subject. Google has published a topic authority system for news only, and topical authority differs from link-based scores such as domain authority. Topical authority matters for AI answers as well as rankings, cannot be read from one number but can be tracked through four practical proxies, is built through four practices that start with a topical map, usually shows over months rather than weeks, and pays off most with outside help on complex subjects.",
+    "blocks": [
+      {
+        "type": "h2",
+        "text": "What Has Google Said About Topic Authority?"
+      },
+      {
+        "type": "p",
+        "text": "Google has described one topic authority system, and it applies to news. According to [Google's announcement of its news topic authority system](https://developers.google.com/search/blog/2023/05/understanding-news-topic-authority), the system highlights expert news sources using three signals:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "How notable a source is for a topic or location",
+          "Influence and original reporting, measured by how other publishers cite it",
+          "Source reputation, such as a history of original reporting"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Google has not published a topical authority score for websites in general, so any tool's topical authority number is an estimate rather than Google's view."
+      },
+      {
+        "type": "h2",
+        "text": "Topical Authority vs Domain Authority"
+      },
+      {
+        "type": "p",
+        "text": "Topical authority describes depth on one subject, whereas domain authority is a third-party score based mainly on backlinks."
+      },
+      {
+        "type": "table",
+        "head": [
+          "",
+          "Topical authority",
+          "Domain authority"
+        ],
+        "rows": [
+          [
+            "Measures",
+            "Depth and reliability on one subject",
+            "Strength of a site's link profile"
+          ],
+          [
+            "Comes from",
+            "Content coverage and internal structure",
+            "Links from other sites"
+          ],
+          [
+            "Who measures it",
+            "No official score; estimated through proxies",
+            "SEO tool vendors, each with its own formula"
+          ],
+          [
+            "Best used for",
+            "Planning content and coverage",
+            "Comparing link profiles"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "A site can have a strong link profile and still have little topical authority on a subject it has only started to cover."
+      },
+      {
+        "type": "h2",
+        "text": "Why Does Topical Authority Matter?"
+      },
+      {
+        "type": "p",
+        "text": "Topical authority matters for three reasons:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "**Depth:** a site that answers the follow-up questions gives searchers the next answer on the same site.",
+          "**Structure:** consistent internal links show how pages relate, which helps search engines understand the whole subject.",
+          "**AI answers:** [Google's AI features generate related queries to gather more information](https://developers.google.com/search/docs/appearance/ai-features), so a site that covers the related questions has more chances to appear."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How Is Topical Authority Measured? 4 Practical Proxies"
+      },
+      {
+        "type": "p",
+        "text": "Topical authority is measured through four practical proxies, since no official score exists. Semrush suggests looking at a wide set of signals, including [search rankings, AI citations and how often people search for the brand](https://www.semrush.com/blog/topical-authority/):"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "**Cluster rankings:** the share of a topic's searches where the site ranks on the opening page of results.",
+          "**Branded topic searches:** growth in Search Console queries that combine the brand with the topic.",
+          "**AI mentions and citations:** how often AI answers name or cite the site for questions on the topic.",
+          "**Topical focus:** how closely the site's pages stay on one subject. Leaked Google documents mention attributes such as siteFocusScore, but how Google uses them is unknown, so treat this proxy as a hypothesis."
+        ]
+      },
+      {
+        "type": "figure",
+        "diagram": "four-proxies",
+        "alt": "Topical authority has no single score; four proxies measure it: cluster rankings, branded topic searches, AI mentions and topical focus.",
+        "caption": "Four practical proxies for topical authority."
+      },
+      {
+        "type": "h2",
+        "text": "How to Build Topical Authority: 4 Practices"
+      },
+      {
+        "type": "figure",
+        "diagram": "core-outer",
+        "alt": "A central entity sits inside a core section of service pages, surrounded by an outer section of guides, definitions, comparisons and problem pages that link inward.",
+        "caption": "The core section covers what the business sells; the outer section builds authority and links back to the core."
+      },
+      {
+        "type": "p",
+        "text": "Topical authority is built through four practices that start once a site knows what it should cover. The four practices are the ones I use on client sites, a practitioner method rather than a process Google has published:"
+      },
+      {
+        "type": "h3",
+        "text": "1. Plan Complete Coverage"
+      },
+      {
+        "type": "p",
+        "text": "Complete coverage starts with a plan of every question the subject raises and which page answers each one. The [guide to creating a topical map](/blog/how-to-create-a-topical-map/) covers that planning step by step."
+      },
+      {
+        "type": "h3",
+        "text": "2. Answer Each Question in One Place"
+      },
+      {
+        "type": "p",
+        "text": "Each question gets one page or one section, so two pages never compete for the same search and every answer has a clear home."
+      },
+      {
+        "type": "h3",
+        "text": "3. Link Pages by Context"
+      },
+      {
+        "type": "p",
+        "text": "Internal links connect pages where their topics meet, inside the section that discusses the related topic, so search engines can follow how the subject fits together."
+      },
+      {
+        "type": "h3",
+        "text": "4. Keep Coverage Current and Consolidated"
+      },
+      {
+        "type": "p",
+        "text": "Search Console shows which sections grow and which stall. Stalled or overlapping pages get merged or updated, and new questions that appear in the data get added to the plan."
+      },
+      {
+        "type": "figure",
+        "diagram": "consolidate",
+        "alt": "Two pages answering the same cake prices question are merged into one page, with a 301 redirect from the old page.",
+        "caption": "Consolidation: overlapping pages become one page that answers the question once."
+      },
+      {
+        "type": "h2",
+        "text": "How Long Does Topical Authority Take?"
+      },
+      {
+        "type": "p",
+        "text": "Topical authority usually takes months to show, and the change often becomes visible around Google's core updates rather than week by week. Google states that after a site improves, [it could take several months for its systems to confirm the site is producing helpful content](https://developers.google.com/search/docs/appearance/core-updates). No fixed timeline applies, because it depends on the subject, the competition and how much content changes."
+      },
+      {
+        "type": "h2",
+        "text": "Need a Topical Map Built for Your Site?"
+      },
+      {
+        "type": "p",
+        "text": "A topical map built by an outside specialist saves the most time when a site is large, covers a complex subject, or already has pages that compete with each other. My [SEO services built on topical maps](/services/) cover the research, the map, the page briefs and the publishing plan."
+      },
+      {
+        "type": "h2",
+        "text": "Topical Authority FAQs"
+      },
+      {
+        "type": "h3",
+        "text": "Is topical authority a Google ranking factor?"
+      },
+      {
+        "type": "p",
+        "text": "No official one. Google has not published a topical authority ranking factor for websites; the term describes coverage and trust that tools estimate."
+      },
+      {
+        "type": "h3",
+        "text": "Can a new site build topical authority?"
+      },
+      {
+        "type": "p",
+        "text": "Yes. A new site with a narrow subject can cover it completely sooner than a broad site can cover many subjects."
+      }
+    ],
+    "readMinutes": 4,
+    "updated": "2026-12-01"
+  },
+  {
+    "slug": "how-to-create-a-topical-map",
+    "date": "2026-12-02",
+    "category": "Topical Maps",
+    "title": "How to Create a Topical Map in 5 Steps",
+    "seoTitle": "How to Create a Topical Map in 5 Steps (With a Sample Map)",
+    "seoDescription": "Create a topical map in five steps: central entity and source context, query network, core and outer sections, briefs, then measurement. Includes a sample map.",
+    "excerpt": "A topical map plans every page a site needs to cover its subject. Five steps to build one, a worked sample map for a bakery, and the tools that help.",
+    "intro": "A topical map is a plan of every page a site needs to cover its subject, organized around one central entity and linked by meaning. Creating one takes five steps: define the central entity and source context, map and filter the query network, build core and outer sections, write briefs and publish, then measure and expand. A sample map for a fictional bakery shows the finished structure, six tools cover the research, and the time it takes depends on the size of the subject, which also decides when outside help is worth it.",
+    "blocks": [
+      {
+        "type": "h2",
+        "text": "How to Create a Topical Map: 5 Steps"
+      },
+      {
+        "type": "p",
+        "text": "The five steps to create a topical map are defining the central entity and source context, mapping and filtering the query network, building core and outer sections, writing briefs and publishing, and measuring and expanding."
+      },
+      {
+        "type": "figure",
+        "diagram": "map-steps",
+        "alt": "Five steps in sequence: central entity, query network, core and outer sections, briefs and publishing, then measuring and expanding, with results looping back to the start.",
+        "caption": "The five steps of a topical map; measurement feeds the next round of the map."
+      },
+      {
+        "type": "h3",
+        "text": "1. Define the Central Entity and Source Context"
+      },
+      {
+        "type": "p",
+        "text": "The central entity is the main subject the site is about, such as \"bakery\" or \"home insurance\". The source context is how the business relates to it: what it sells, how it earns and who it serves. A bakery that sells wedding cakes and a recipe blog share a central entity but need different maps."
+      },
+      {
+        "type": "p",
+        "text": "Defining the central entity comes from Koray Tuğberk Gübür's practitioner framework, and it lines up with Google's helpful content guidance, which asks whether a site has [a primary purpose or focus](https://developers.google.com/search/docs/fundamentals/creating-helpful-content)."
+      },
+      {
+        "type": "h3",
+        "text": "2. Map and Filter the Query Network"
+      },
+      {
+        "type": "p",
+        "text": "The query network starts with the searches around the entity from Search Console, People Also Ask, autocomplete and competitor pages. Split each search into an entity and an attribute, then keep the attributes that pass three tests:"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Test",
+          "Question it answers"
+        ],
+        "rows": [
+          [
+            "Prominence",
+            "Is the attribute central to the entity?"
+          ],
+          [
+            "Popularity",
+            "Do enough people search for it?"
+          ],
+          [
+            "Relevance",
+            "Does it matter to this business?"
+          ]
+        ]
+      },
+      {
+        "type": "figure",
+        "diagram": "three-tests",
+        "alt": "A candidate attribute passes three tests, prominence, popularity and relevance, before it is kept in the map.",
+        "caption": "The three tests every attribute passes before it earns a place in the map."
+      },
+      {
+        "type": "p",
+        "text": "Attributes that pass all three tests become core pages. Attributes that are only popular, with no link to the business, are left out. The three tests are practitioner method rather than a Google rule."
+      },
+      {
+        "type": "h3",
+        "text": "3. Build the Core and Outer Sections"
+      },
+      {
+        "type": "p",
+        "text": "The core section pairs the central entity with what the business sells and gets the most depth. The outer section covers the entity's other attributes as single pages that link back to the core."
+      },
+      {
+        "type": "p",
+        "text": "Before giving an attribute its own page, check that enough people search for it. Thin pages for every small variation can fall under [Google's doorway abuse policy](https://developers.google.com/search/docs/essentials/spam-policies), which covers pages created to rank for similar searches, so small variations become sections of a larger page instead."
+      },
+      {
+        "type": "h3",
+        "text": "4. Write Briefs and Publish"
+      },
+      {
+        "type": "p",
+        "text": "Each page gets a brief with its headings, the questions it answers and the pages it links to. Map each node to a URL and a title, then publish the most important core section ahead of the outer pages, which is practitioner advice rather than a Google rule."
+      },
+      {
+        "type": "h3",
+        "text": "5. Measure, Expand and Consolidate"
+      },
+      {
+        "type": "p",
+        "text": "Search Console tracks impressions and clicks for each section. Expand the map into new attributes where demand appears, and merge or redirect pages that compete for the same search."
+      },
+      {
+        "type": "h2",
+        "text": "Sample Topical Map: A Fictional Kathmandu Bakery"
+      },
+      {
+        "type": "p",
+        "text": "The sample topical map below belongs to a fictional bakery in Kathmandu, created only to show how the structure works. The central entity is \"bakery\", and the source context is a Kathmandu bakery that sells custom cakes for events, with online ordering."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Section",
+          "Page",
+          "Purpose"
+        ],
+        "rows": [
+          [
+            "Core",
+            "Custom Cakes in Kathmandu",
+            "Hub page for every cake the bakery sells"
+          ],
+          [
+            "Core",
+            "Wedding Cakes",
+            "Designs, sizes and ordering lead times"
+          ],
+          [
+            "Core",
+            "Birthday Cakes",
+            "Themes, flavours and same-day options"
+          ],
+          [
+            "Core",
+            "Eggless Cakes",
+            "Range for customers who avoid eggs"
+          ],
+          [
+            "Core",
+            "Cake Delivery in Kathmandu",
+            "Delivery areas, timing and charges"
+          ],
+          [
+            "Core",
+            "Cake Prices",
+            "Price ranges by size and design"
+          ],
+          [
+            "Outer",
+            "How to Choose a Wedding Cake Size",
+            "Answers a planning question; links to Wedding Cakes"
+          ],
+          [
+            "Outer",
+            "How Long Does a Cake Stay Fresh?",
+            "Answers a storage question; links to Custom Cakes"
+          ],
+          [
+            "Outer",
+            "Buttercream vs Fondant",
+            "Compares two finishes; links to Wedding Cakes"
+          ],
+          [
+            "Outer",
+            "Cake Flavours Explained",
+            "Describes flavours; links to Birthday Cakes"
+          ]
+        ]
+      },
+      {
+        "type": "figure",
+        "diagram": "bakery-map",
+        "alt": "Sample map: a Custom Cakes in Kathmandu hub with five core pages and four outer guides linking to the core pages they support.",
+        "caption": "The fictional bakery map as a diagram: core pages under the hub, outer guides linking in."
+      },
+      {
+        "type": "p",
+        "text": "The core pages carry the orders, while the outer pages answer the questions buyers ask before ordering and send them to the matching core page."
+      },
+      {
+        "type": "h2",
+        "text": "6 Tools for Building a Topical Map"
+      },
+      {
+        "type": "p",
+        "text": "The six tools for building a topical map are:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "**Google Search Console:** the searches a site already appears for.",
+          "**People Also Ask and autocomplete:** the follow-up questions around each topic.",
+          "**Ahrefs or Semrush:** competitor topics and search demand.",
+          "**Google Trends:** seasonal patterns in demand.",
+          "**Google Sheets:** the map itself, with one row per page.",
+          "**A whiteboard or flowchart tool:** the visual structure of sections and links."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How Long Does a Topical Map Take, and When Do You Need Help?"
+      },
+      {
+        "type": "p",
+        "text": "The time a topical map takes depends on the size of the subject: the number of entities, attributes and existing pages involved. Outside help pays off when the site is large, the subject is complex, or existing pages already compete with each other. My [topical map and content strategy services](/services/) cover the full map, the page briefs and the publishing plan."
+      },
+      {
+        "type": "h2",
+        "text": "Topical Map FAQs"
+      },
+      {
+        "type": "h3",
+        "text": "What is the difference between a topical map and a keyword map?"
+      },
+      {
+        "type": "p",
+        "text": "A keyword map assigns search phrases to existing pages, while a topical map decides which pages should exist at all and how they connect."
+      },
+      {
+        "type": "h3",
+        "text": "Is a topical map the same as topic clusters?"
+      },
+      {
+        "type": "p",
+        "text": "No. Topic clusters group pages around a pillar page, while a topical map plans the whole subject, including which clusters exist and how they connect."
+      },
+      {
+        "type": "h3",
+        "text": "Can ChatGPT create a topical map?"
+      },
+      {
+        "type": "p",
+        "text": "ChatGPT can draft a list of topics, but ChatGPT cannot see a site's Search Console data or judge which attributes matter to the business, so its draft needs checking against real search data."
+      },
+      {
+        "type": "h3",
+        "text": "How often should a topical map be updated?"
+      },
+      {
+        "type": "p",
+        "text": "Update it whenever Search Console shows new searches around the subject or a section stops gaining visibility."
+      }
+    ],
+    "readMinutes": 4,
+    "updated": "2026-12-02"
+  },
+  {
+    "slug": "entity-seo",
+    "date": "2026-12-02",
+    "category": "Entity SEO",
+    "title": "Entity SEO: How a Brand Gets Recognized by Google and AI Answers",
+    "seoTitle": "Entity SEO: How Brands Get Recognized by Google and AI",
+    "seoDescription": "Entity SEO makes a brand clearly identifiable to Google and AI answers. Learn six signals, see a Person schema example with sameAs, and how to check recognition.",
+    "excerpt": "Entity SEO makes a brand clearly identifiable to Google and AI answers. Six signals that help, a real schema example, and how to check recognition.",
+    "intro": "Entity SEO is the practice of making a brand, its people and its products clearly identifiable to search engines and AI answers, so they are understood as specific things rather than strings of words. An entity differs from a keyword, and search systems recognize a brand by finding facts that agree across many sources. Six signals help a brand become an entity, a Person schema example shows the markup, four simple checks confirm recognition, entity SEO has clear limits, and outside help pays off for brands with common names or several locations.",
+    "blocks": [
+      {
+        "type": "h2",
+        "text": "How Is an Entity Different From a Keyword?"
+      },
+      {
+        "type": "p",
+        "text": "An entity is a specific thing, whereas a keyword is a string of words that may refer to several things. Semrush defines an entity as [a single, unique and well-defined thing](https://www.semrush.com/blog/entity-based-seo-strategy/), such as a company, a person or a city."
+      },
+      {
+        "type": "table",
+        "head": [
+          "",
+          "Keyword",
+          "Entity"
+        ],
+        "rows": [
+          [
+            "What it is",
+            "A phrase people type",
+            "A specific thing with properties"
+          ],
+          [
+            "Ambiguity",
+            "One word can mean many things, such as \"Apple\"",
+            "One meaning, clear from its context"
+          ],
+          [
+            "How it is matched",
+            "By the words on the page",
+            "By identity, attributes and relationships"
+          ],
+          [
+            "Example",
+            "\"seo specialist nepal\"",
+            "Rajesh Tudu, an SEO specialist based in Nepal"
+          ]
+        ]
+      },
+      {
+        "type": "figure",
+        "diagram": "keyword-entity",
+        "alt": "The keyword Apple can mean the fruit, the company or a record label; the entity Apple Inc. has one meaning.",
+        "caption": "A keyword can mean many things; an entity has one meaning."
+      },
+      {
+        "type": "h2",
+        "text": "How Do Google and AI Answers Recognize a Brand Entity?"
+      },
+      {
+        "type": "p",
+        "text": "Google and AI answers recognize a brand entity by finding consistent facts about it across many sources and connecting them to one identity, such as an entry in Google's Knowledge Graph."
+      },
+      {
+        "type": "figure",
+        "diagram": "entity-graph",
+        "alt": "A brand entity in the centre, confirmed by its website and schema, LinkedIn and Wikidata via sameAs, business profiles with matching facts, and mentions on other sites.",
+        "caption": "A brand becomes a clear entity when its own site and outside sources describe it the same way."
+      },
+      {
+        "type": "p",
+        "text": "Google has not published exactly how this works for every brand, so the explanation here is practitioner interpretation: the more independent sources agree on a brand's name, location, offerings and people, the easier the brand is to treat as one entity."
+      },
+      {
+        "type": "h2",
+        "text": "6 Signals That Help a Brand Become an Entity"
+      },
+      {
+        "type": "p",
+        "text": "The six signals that help a brand become an entity are:"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "**Consistent brand name and About page:** the same name, description and key facts everywhere, with an About page that states who runs the business.",
+          "**Organization and Person schema with sameAs:** structured data that states the brand's type and details, with a sameAs list of its profiles elsewhere. Google's documentation describes sameAs as [the URL of a page on another website with additional information about your organization](https://developers.google.com/search/docs/appearance/structured-data/organization); it is not a ranking factor.",
+          "**Complete Google Business Profile:** for local businesses, Google says [local results are mainly based on relevance, distance and popularity](https://support.google.com/business/answer/7091), so an accurate, complete profile helps.",
+          "**Wikidata entry where the brand is notable:** a structured record other systems can reference. A Wikidata entry is practitioner advice, not a Google requirement, and it suits only brands that meet [Wikidata's notability rules](https://www.wikidata.org/wiki/Wikidata:Notability).",
+          "**Third-party mentions and profiles:** industry sites, directories and media coverage that agree on the brand's facts.",
+          "**Content on the brand's subject:** pages that cover the brand's subject in depth, connecting the brand to that topic."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Example: Person Schema With sameAs"
+      },
+      {
+        "type": "p",
+        "text": "The example below follows the Person markup pattern used on this site, with sameAs links to verified profiles:"
+      },
+      {
+        "type": "code",
+        "text": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"Person\",\n  \"name\": \"Rajesh Tudu\",\n  \"jobTitle\": \"SEO Specialist\",\n  \"url\": \"https://rajeshtudu.com.np/\",\n  \"worksFor\": { \"@type\": \"Organization\", \"name\": \"Enfity\" },\n  \"address\": { \"@type\": \"PostalAddress\", \"addressCountry\": \"Nepal\" },\n  \"sameAs\": [\n    \"https://linkedin.com/in/rajeshtudu\",\n    \"https://github.com/rajeshtudu\",\n    \"https://x.com/tudurajesh0\",\n    \"https://www.youtube.com/@rajeshtuduseo\"\n  ]\n}"
+      },
+      {
+        "type": "p",
+        "text": "Every value in markup like this should match what the visible page says. Google's Rich Results Test confirms the markup is valid before it goes live."
+      },
+      {
+        "type": "h2",
+        "text": "How to Check Whether Google Sees Your Brand as an Entity"
+      },
+      {
+        "type": "p",
+        "text": "Four checks show whether Google and AI answers recognize a brand:"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Search the brand name and look for a Knowledge Panel beside the results.",
+          "Query the Google Knowledge Graph Search API for the brand name and check whether an entity record returns.",
+          "Paste the About page into Google's Natural Language API demo and see whether the brand is extracted as an organization.",
+          "Ask AI assistants what the brand does and compare the answer with the brand's own facts."
+        ]
+      },
+      {
+        "type": "figure",
+        "diagram": "entity-checks",
+        "alt": "Four checks in order: Knowledge Panel, Knowledge Graph API, Natural Language API and AI assistants.",
+        "caption": "Four checks that show whether Google sees a brand as an entity."
+      },
+      {
+        "type": "h2",
+        "text": "What Entity SEO Cannot Do"
+      },
+      {
+        "type": "p",
+        "text": "Entity SEO cannot replace the basics: schema markup is not a ranking factor, and no markup makes a thin site rank. Ahrefs makes the case that [entity SEO is simply SEO done thoroughly](https://ahrefs.com/blog/entity-seo/), and the signals above work only when the content and reputation behind them are real."
+      },
+      {
+        "type": "p",
+        "text": "Practices such as keeping the business name, address and phone number identical everywhere are widely recommended, but Google has not confirmed them as ranking factors, so treat them as good hygiene rather than levers."
+      },
+      {
+        "type": "h2",
+        "text": "Need Help Building Your Brand Entity?"
+      },
+      {
+        "type": "p",
+        "text": "Entity work pays off most for brands with a common name, several locations or a new market to enter, where search engines are most likely to confuse them. My [entity SEO services](/services/) cover the brand audit, schema, profiles and the content plan."
+      },
+      {
+        "type": "h2",
+        "text": "Entity SEO FAQs"
+      },
+      {
+        "type": "h3",
+        "text": "Does schema markup improve rankings?"
+      },
+      {
+        "type": "p",
+        "text": "Not directly. Google presents structured data as a way to help it understand a page and to qualify for rich results, not as a way to rank pages higher."
+      },
+      {
+        "type": "h3",
+        "text": "Do I need a Wikipedia page?"
+      },
+      {
+        "type": "p",
+        "text": "No. Wikipedia only covers notable subjects, and a business can still build recognition through consistent profiles, schema and third-party mentions."
+      }
+    ],
+    "readMinutes": 4,
+    "updated": "2026-12-02"
+  },
+  {
+    "slug": "where-google-search-is-heading",
+    "date": "2026-12-04",
+    "category": "Search Updates",
+    "title": "Where Google Search Is Heading: 6 Shifts From the 2025 and 2026 Updates",
+    "seoTitle": "Where Google Search Is Heading: 6 Shifts From 2025-2026 Updates",
+    "seoDescription": "My reading of Google's 2025 and 2026 core updates, spam updates and documentation changes: six shifts in AI answers, spam, content, schema, reporting and local.",
+    "excerpt": "Google's updates and documentation changes since mid-2025 point in one direction. My research on six shifts, and what they mean for planning a site.",
+    "intro": "Google Search is heading toward AI answers built on ordinary SEO, stricter spam rules that now cover those answers, and a premium on original, expert content. Since mid-2025 Google has run six core updates and five spam updates, folded AI Overviews and AI Mode into its core documentation, retired the FAQ rich result, started reporting AI visibility in Search Console, and moved local results into its own aggregator units. Several popular SEO claims no longer hold, and a topical map is how I plan sites for this direction. Everything below is current as of 4 December 2026 and sourced to Google's own pages.",
+    "blocks": [
+      {
+        "type": "h2",
+        "text": "What Has Google Changed Since Mid-2025?"
+      },
+      {
+        "type": "p",
+        "text": "Google has run six core updates and five spam updates since June 2025, according to its [Search Status Dashboard update history](https://status.search.google.com/products/rGHU1u87FJnkP6W2GwMi/history):"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Update",
+          "Started",
+          "Rollout"
+        ],
+        "rows": [
+          [
+            "June 2025 core update",
+            "30 June 2025",
+            "About 17 days"
+          ],
+          [
+            "August 2025 spam update",
+            "26 August 2025",
+            "About 26 days"
+          ],
+          [
+            "December 2025 core update",
+            "11 December 2025",
+            "About 18 days"
+          ],
+          [
+            "March 2026 spam update",
+            "24 March 2026",
+            "Under a day"
+          ],
+          [
+            "March 2026 core update",
+            "27 March 2026",
+            "About 12 days"
+          ],
+          [
+            "May 2026 core update",
+            "21 May 2026",
+            "About 12 days"
+          ],
+          [
+            "June 2026 spam update",
+            "24 June 2026",
+            "About 2 days"
+          ],
+          [
+            "August 2026 spam update",
+            "18 August 2026",
+            "About 2 days"
+          ],
+          [
+            "September 2026 spam update",
+            "24 September 2026",
+            "About 14 days"
+          ],
+          [
+            "November 2026 core update",
+            "10 November 2026",
+            "About 13 days"
+          ],
+          [
+            "December 2026 core update",
+            "24 November 2026",
+            "Still rolling out on 4 December 2026"
+          ]
+        ]
+      },
+      {
+        "type": "figure",
+        "diagram": "update-timeline",
+        "alt": "Timeline of Google core and spam updates from June 2025 to November 2026.",
+        "caption": "Core and spam updates from June 2025 to November 2026, from the table above."
+      },
+      {
+        "type": "figure",
+        "diagram": "search-shifts",
+        "alt": "Six shifts in Google Search: AI Overviews and AI Mode, spam policies covering AI answers, original expert content, shrinking structured data, Search Console AI reporting, and Google's own local units.",
+        "caption": "The six shifts covered in this guide."
+      },
+      {
+        "type": "p",
+        "text": "The gap between core updates has ranged from about six months to two weeks: the November and December 2026 updates started 14 days apart. Google advises judging an update only after it is marked complete, plus at least a week of data, so the December 2026 update is too early to read."
+      },
+      {
+        "type": "h2",
+        "text": "Shift 1: AI Overviews and AI Mode Are Now Ordinary Search"
+      },
+      {
+        "type": "p",
+        "text": "AI Overviews and AI Mode are now part of standard Google Search, and Google treats optimizing for them as normal SEO. Its [guide to optimizing for generative AI search](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) says that optimizing for generative AI search is still SEO, and it defines query fan-out as a set of concurrent, related queries the model generates to gather more information."
+      },
+      {
+        "type": "p",
+        "text": "Fan-out means one question becomes several related searches behind the scenes. A site that answers the follow-up questions around a topic has more pages that can match those searches, which is the case for planning content by topic rather than by single keyword."
+      },
+      {
+        "type": "h2",
+        "text": "Shift 2: Spam Policies Now Cover AI Answers"
+      },
+      {
+        "type": "p",
+        "text": "Google clarified in May 2026 that its spam policies apply to all of Google Search, including generative AI responses. The same AI guide warns that creating separate pages for each query variation to manipulate rankings or AI responses breaks the [scaled content abuse policy](https://developers.google.com/search/docs/essentials/spam-policies)."
+      },
+      {
+        "type": "p",
+        "text": "My reading: a page needs its own reason to exist, such as its own proof, examples or data. A variation without that belongs as a section of its parent page, not as a new URL."
+      },
+      {
+        "type": "h2",
+        "text": "Shift 3: Original, Expert Content Is What Stands Out"
+      },
+      {
+        "type": "p",
+        "text": "Original content built on direct experience is what Google asks for most clearly in its 2026 guidance. The AI guide points to content that offers unique expert or experienced takes that go beyond common knowledge."
+      },
+      {
+        "type": "p",
+        "text": "When an AI answer can summarize the common knowledge on a topic, the pages worth citing are the ones that add something the summary cannot: real results, worked examples and methods tested in practice."
+      },
+      {
+        "type": "h2",
+        "text": "Shift 4: Structured Data Is Shrinking"
+      },
+      {
+        "type": "p",
+        "text": "Google is narrowing structured data to the features it still shows. Its [Search documentation changelog](https://developers.google.com/search/updates) records a deprecation notice for the FAQ rich result in May 2026, followed by the removal of its documentation, and a deprecation notice for practice problem markup in November 2025."
+      },
+      {
+        "type": "p",
+        "text": "The AI guide adds that structured data is not required for generative AI search and that no special schema.org markup is needed, while recommending it for the rich results it supports. Schema helps search engines understand a page; it is not a shortcut into AI answers."
+      },
+      {
+        "type": "h2",
+        "text": "Shift 5: Search Console Is Starting to Measure AI Visibility"
+      },
+      {
+        "type": "p",
+        "text": "Search Console is becoming the place to measure AI visibility. In December 2026 Google added guidance on new Search Console reporting for generative AI features and renamed preferred sources to favorites, and in November 2026 it documented how to identify Google Search traffic through HTTP Referer headers."
+      },
+      {
+        "type": "p",
+        "text": "For site owners, this means AI visibility can be reported from Google's own data rather than estimated from third-party tools."
+      },
+      {
+        "type": "h2",
+        "text": "Shift 6: Local and Comparison Results Flow Through Google's Own Units"
+      },
+      {
+        "type": "p",
+        "text": "Google is showing more comparison and local results through its own aggregator and supplier units. On 4 December 2026 it updated their documentation to say these units can also appear in AI Mode and AI Overviews."
+      },
+      {
+        "type": "p",
+        "text": "My reading: for local businesses, an accurate Google Business Profile and genuine reviews are likely to matter more as these units spread, since Google builds them from its own data."
+      },
+      {
+        "type": "h2",
+        "text": "5 SEO Claims to Stop Repeating"
+      },
+      {
+        "type": "p",
+        "text": "Google's own documentation contradicts five popular SEO claims:"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "**AEO and GEO are a separate discipline:** Google says optimizing for generative AI search is still SEO.",
+          "**You need an llms.txt file:** Google lists llms.txt files among the things site owners can ignore for Google Search.",
+          "**Special schema gets you into AI Overviews:** Google says no special schema.org markup is needed.",
+          "**FAQ schema wins a search feature:** Google deprecated the FAQ rich result in 2026.",
+          "**More pages for more query variations means more traffic:** Google calls variation pages built to manipulate results scaled content abuse."
+        ]
+      },
+      {
+        "type": "figure",
+        "diagram": "stop-claims",
+        "alt": "Five SEO claims to stop repeating, each crossed out with the correction: still SEO, llms.txt ignored, no special schema, FAQ rich result deprecated, variation pages risk scaled content.",
+        "caption": "Five claims to stop repeating, and what Google says instead."
+      },
+      {
+        "type": "h2",
+        "text": "How to Plan a Site for Where Search Is Heading"
+      },
+      {
+        "type": "p",
+        "text": "A site built for this direction covers its topic completely, gives every page a reason to exist, and measures results in Google's own reports. I plan that with a five-step topical map: define the central entity and source context, map and filter the query network, build core and outer sections, write briefs and publish, then measure and consolidate."
+      },
+      {
+        "type": "p",
+        "text": "The page-or-section decision in step three answers the scaled-content warning directly: a candidate page with its own proof becomes a page, and one without it becomes a section. My [SEO services built on topical maps](/services/) apply that process to client sites."
+      }
+    ],
+    "readMinutes": 5,
+    "updated": "2026-12-04"
+  },
+  {
+    "slug": "seo-audit-cost",
+    "date": "2026-12-03",
+    "updated": "2026-12-03",
+    "category": "SEO Audits",
+    "readMinutes": 6,
+    "title": "How Much Does an SEO Audit Cost? Prices by Provider and Scope",
+    "seoTitle": "How Much Does an SEO Audit Cost? 2026 Price Ranges",
+    "seoDescription": "An SEO audit costs from under $500 for an automated scan to $10,000+ for an enterprise audit. See prices by provider, what drives the cost and what each tier includes.",
+    "excerpt": "SEO audit prices run from free scans to $20,000+ enterprise audits. Price ranges by provider, the five factors behind the cost, and how to tell a fair quote.",
+    "intro": "An SEO audit costs from nothing for an automated scan to $10,000 or more for an enterprise audit, and most audits worth paying for cost $500 to $7,500. SEO audit cost depends on who runs the audit, from freelancers to agencies, and on five factors led by site size. Each price tier includes a different depth of review, free tools cover only part of an audit, and an audit pays for itself only when its fixes are made. A one-specialist audit from Rajesh Tudu starts at $300, and a fair quote names its scope, its evidence and the work it leaves out.",
+    "blocks": [
+      {
+        "type": "h2",
+        "text": "How Much Does an SEO Audit Cost?"
+      },
+      {
+        "type": "p",
+        "text": "An SEO audit costs $500 to $7,500 for most audits that go beyond an automated scan. [Neil Patel's audit pricing guide puts most audits worth paying for at $500 to $7,500](https://neilpatel.com/blog/seo-audit-pricing/) and treats anything under $500 as usually automated. Prices split into four tiers:"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Audit tier",
+          "Typical price",
+          "What you get"
+        ],
+        "rows": [
+          [
+            "Free tools and quick scans",
+            "$0 to $150",
+            "An automated report of crawl errors and on-page warnings"
+          ],
+          [
+            "Lite audit or freelancer",
+            "$500 to $2,500",
+            "A manual review of a small site with a fix list"
+          ],
+          [
+            "Full strategic audit",
+            "$2,500 to $7,500",
+            "Technical, content and link review with priorities"
+          ],
+          [
+            "Enterprise audit",
+            "$10,000 to $20,000+",
+            "Large or multi-site audits with custom analysis"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Real spending sits lower than agency price lists. [WebFX's survey of 250 US businesses found 43% paid $101 to $750 for an SEO audit](https://www.webfx.com/blog/seo/how-much-does-seo-audit-cost/), which matches the lite tier rather than the strategic one."
+      },
+      {
+        "type": "figure",
+        "diagram": "audit-price-ladder",
+        "alt": "A price ladder of four SEO audit tiers: free scans $0 to $150, lite audits $500 to $2,500, full strategic audits $2,500 to $7,500 and enterprise audits $10,000 to $20,000 and above.",
+        "caption": "SEO audit price tiers, from automated scans to enterprise audits."
+      },
+      {
+        "type": "h2",
+        "text": "SEO Audit Cost by Provider"
+      },
+      {
+        "type": "p",
+        "text": "SEO audit cost by provider ranges from under $100 on gig sites to a five-figure agency package. Each provider type trades price against depth:"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Provider",
+          "Price",
+          "Source"
+        ],
+        "rows": [
+          [
+            "Gig-site freelancer",
+            "Under $100",
+            "AgencyAnalytics, 2025"
+          ],
+          [
+            "Independent specialist or lite audit",
+            "$500 to $2,500",
+            "Neil Patel, 2025"
+          ],
+          [
+            "Agency, small site under 20 pages",
+            "$500 to $1,000",
+            "AgencyAnalytics, 2025"
+          ],
+          [
+            "Agency, site over 1,000 pages",
+            "$10,000 to $15,000",
+            "AgencyAnalytics, 2025"
+          ],
+          [
+            "Agency hourly rate",
+            "$50 to $250 per hour",
+            "AgencyAnalytics, 2025"
+          ],
+          [
+            "Large agency audit package",
+            "From $8,600",
+            "WebFX, 2026"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Hourly pricing explains most of the spread. [AgencyAnalytics reports that agencies charge $50 to $150+ per hour, and up to $250 an hour for established agencies](https://agencyanalytics.com/blog/how-much-to-charge-seo-audit), so a 10-hour audit and a 60-hour audit land in different tiers from the same provider."
+      },
+      {
+        "type": "h2",
+        "text": "What Drives the Cost of an SEO Audit? 5 Factors"
+      },
+      {
+        "type": "p",
+        "text": "The cost of an SEO audit is driven by five factors, and site size outweighs the rest because every extra template and section adds review time."
+      },
+      {
+        "type": "ol",
+        "items": [
+          "**Site size:** the number of pages and templates sets how long the crawl review and page checks take.",
+          "**Audit scope:** a technical-only audit costs less than one that adds content, links, local and AI visibility.",
+          "**Provider experience:** senior specialists and established agencies charge higher hourly rates.",
+          "**Competition:** audits in competitive markets compare the site against more and stronger competitors.",
+          "**Turnaround:** a rushed deadline raises the price, and WebFX notes a rush can double it."
+        ]
+      },
+      {
+        "type": "figure",
+        "diagram": "audit-cost-factors",
+        "alt": "Five factors that drive SEO audit cost: site size, audit scope, provider experience, competition and turnaround, with site size the largest.",
+        "caption": "Five factors behind an SEO audit quote; site size carries the most weight."
+      },
+      {
+        "type": "h2",
+        "text": "What Does an SEO Audit Include at Each Price?"
+      },
+      {
+        "type": "p",
+        "text": "An SEO audit includes more review areas and more manual checking as the price rises. Each tier adds depth to the one below it:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "**Under $500:** an automated crawl report with errors, warnings and page speed scores, with little or no prioritisation.",
+          "**$500 to $2,500:** a manual review of indexing, technical health and on-page relevance for a small site, with a fix list.",
+          "**$2,500 to $7,500:** technical, content, internal-link and backlink review, competitor comparison and a prioritized plan.",
+          "**$10,000 and above:** multi-site or large-catalog audits, custom data work and implementation support."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Free SEO Audit Tools vs a Paid SEO Audit"
+      },
+      {
+        "type": "p",
+        "text": "Free SEO audit tools find technical errors, and a paid SEO audit explains which errors matter and in what order to fix them. Google Search Console is free and shows indexing status and the queries a site already earns. Crawlers list broken links, redirects and missing tags. Neither tool judges whether a page matches search intent, whether two pages compete for the same query, or which fix will move traffic. That judgment is the work a paid audit charges for."
+      },
+      {
+        "type": "h2",
+        "text": "Is an SEO Audit Worth the Cost?"
+      },
+      {
+        "type": "p",
+        "text": "An SEO audit is worth the cost when the fixes it finds get made. The audit fee buys a diagnosis, and search visibility changes only after the fixes are implemented, by an in-house team, a developer or an SEO provider. An audit is most worth paying for after a traffic drop, before a redesign or migration, and at the start of new SEO work, because each of those moments has a question the data can answer."
+      },
+      {
+        "type": "p",
+        "text": "The cost of fixing the findings is separate from the audit fee. A technical issue on a page template may take a developer an hour, while a content problem across a whole section may need weeks of rewriting, so a useful audit estimates the effort behind each fix as well as its impact."
+      },
+      {
+        "type": "h2",
+        "text": "What My SEO Audit Costs"
+      },
+      {
+        "type": "p",
+        "text": "My SEO audit costs from $300 in US dollars, for a one-time review with a prioritized fix plan. The [SEO audit service](/services/seo-audit/) covers indexing, technical health, page relevance, topic coverage, internal links, entity signals and local and off-page signals. The quote depends on the number of pages, the platform and how many of those review areas the goal needs, so a small service site sits near the starting price and a large store costs more."
+      },
+      {
+        "type": "p",
+        "text": "The starting price sits below the strategic tier because the review is run by one specialist with no agency overhead, and the findings are written for whoever makes the fixes."
+      },
+      {
+        "type": "h2",
+        "text": "How to Tell a Fair SEO Audit Quote"
+      },
+      {
+        "type": "p",
+        "text": "A fair SEO audit quote states what is reviewed, what evidence backs each finding and what the audit leaves out. Four checks separate a fair quote from an overpriced or underpriced one:"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "**Named scope:** the quote lists the review areas and the number of pages or templates covered.",
+          "**Manual review:** the findings go beyond a tool export, with each issue tied to affected URLs.",
+          "**Priorities:** the deliverable ranks fixes by expected impact and effort rather than listing every warning.",
+          "**No ranking promise:** the provider does not guarantee positions, because no one controls Google's results."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "freelance-seo-vs-agency",
+    "date": "2026-12-03",
+    "updated": "2026-12-03",
+    "category": "Hiring SEO Help",
+    "readMinutes": 6,
+    "title": "Freelance SEO vs Agency: Costs, Trade-Offs and How to Choose",
+    "seoTitle": "Freelance SEO vs Agency: Which Should You Hire?",
+    "seoDescription": "A freelance SEO costs less and works with you directly; an agency adds a team and continuity. Compare costs, trade-offs and a decision path for your site.",
+    "excerpt": "Freelance SEO costs less and gives direct contact; an agency brings a team and continuity. Costs, six trade-offs and a decision path.",
+    "intro": "A freelance SEO suits most small and mid-sized sites that need a specialist and can make changes themselves, and an SEO agency suits large sites that need several specialists and implementation at scale. Freelance SEO costs roughly half of agency rates, and the two differ on six trade-offs from contact to continuity. Site size, in-house resources and risk decide the choice, a hybrid of both often works best, a short vetting checklist protects either hire, and Rajesh Tudu works as a freelance SEO on hourly or monthly contracts.",
+    "blocks": [
+      {
+        "type": "h2",
+        "text": "What Is the Difference Between a Freelance SEO and an SEO Agency?"
+      },
+      {
+        "type": "p",
+        "text": "A freelance SEO is one specialist who plans and often carries out the SEO work personally, while an SEO agency is a company with a team of specialists, account managers and sometimes developers and writers. A freelancer sells depth in a few areas and direct contact; an agency sells breadth, capacity and continuity when one person is away."
+      },
+      {
+        "type": "figure",
+        "diagram": "freelance-agency-compare",
+        "alt": "Freelance SEO: one specialist, direct contact, lower cost, depth in a few areas. SEO agency: a team, account manager layer, higher cost, breadth and continuity.",
+        "caption": "One specialist versus a team: the core difference between a freelance SEO and an SEO agency."
+      },
+      {
+        "type": "h2",
+        "text": "Freelance SEO vs Agency Cost"
+      },
+      {
+        "type": "p",
+        "text": "Freelance SEO costs about half of agency rates for hourly, project and monthly work. [Clutch puts freelance SEO at $50 to $150 per hour against $100 to $300 per hour for agencies](https://clutch.co/seo-firms/resources/freelance-seo-vs-agency), with the same gap in project and retainer pricing:"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Pricing model",
+          "Freelance SEO",
+          "SEO agency"
+        ],
+        "rows": [
+          [
+            "Hourly",
+            "$50 to $150",
+            "$100 to $300"
+          ],
+          [
+            "Per project",
+            "$500 to $5,000",
+            "$2,500 to $30,000+"
+          ],
+          [
+            "Monthly retainer",
+            "$500 to $2,500+",
+            "$3,000 to $15,000+"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "These ranges come from one marketplace and are not backed by a published survey, so treat them as a guide rather than a benchmark. The full cost of either hire also includes whoever makes the changes: a freelancer's plan may still need a developer and a writer, while an agency retainer may include both."
+      },
+      {
+        "type": "h2",
+        "text": "6 Trade-Offs Between a Freelance SEO and an Agency"
+      },
+      {
+        "type": "p",
+        "text": "The trade-offs between a freelance SEO and an agency come down to six points:"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Trade-off",
+          "Freelance SEO",
+          "SEO agency"
+        ],
+        "rows": [
+          [
+            "Contact",
+            "Direct, with the person doing the work",
+            "Through an account manager"
+          ],
+          [
+            "Skills",
+            "Deep in one or two areas",
+            "Broad, across several specialists"
+          ],
+          [
+            "Capacity",
+            "Limited by one person's hours",
+            "Scales with the team"
+          ],
+          [
+            "Continuity",
+            "Work pauses if the freelancer is unavailable",
+            "Another team member covers"
+          ],
+          [
+            "Contract",
+            "Often project-based or monthly",
+            "Often 6 to 12 months"
+          ],
+          [
+            "Implementation",
+            "Usually needs your developer and writers",
+            "May include development and content"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Agency contracts are a common sticking point. [Contra notes that many agencies ask for commitments of 6 to 12 months](https://contra.com/p/QWcOgRAo-agency-vs-freelance-seo-expert-which-path-is-right-for-your-business), so a business that wants to test the relationship has more room with a freelancer."
+      },
+      {
+        "type": "h2",
+        "text": "When to Hire a Freelance SEO"
+      },
+      {
+        "type": "p",
+        "text": "A freelance SEO is the better hire when the site is small to mid-sized, the business can make changes in-house and the work needs one specialist rather than a team. Four situations fit a freelancer:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "**A focused problem:** a traffic drop, a migration or a topical map that needs one expert.",
+          "**An in-house team that implements:** developers and writers who can act on a clear plan.",
+          "**A tight budget:** lower overhead puts specialist work within reach.",
+          "**A need for direct contact:** the owner wants to talk to the person doing the work."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "When to Hire an SEO Agency"
+      },
+      {
+        "type": "p",
+        "text": "An SEO agency is the better hire when the site is large, the work spans technical, content and links at once, and the business has no team to implement. [DBS Website points to sites in the hundreds of pages as the point where agency capacity starts to matter](https://www.dbswebsite.com/blog/freelance-seo-vs-seo-agency/), along with signs such as audits that never get acted on."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "**Large or complex sites:** hundreds of pages, several markets or a big product catalog.",
+          "**No in-house implementation:** the agency writes, builds and publishes as well as plans.",
+          "**Several disciplines at once:** technical SEO, content, digital PR and reporting in parallel.",
+          "**Low tolerance for gaps:** the work cannot pause for one person's leave or illness."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How to Decide Between a Freelance SEO and an Agency"
+      },
+      {
+        "type": "p",
+        "text": "The decision between a freelance SEO and an agency follows three questions, asked in order: how large and complex the site is, who will implement the changes, and how much risk a single point of contact carries for the business."
+      },
+      {
+        "type": "figure",
+        "diagram": "freelance-agency-decision",
+        "alt": "Decision path: if the site is large and complex, choose an agency; if not, ask whether the team can implement changes; if yes, choose a freelancer; if no, ask whether one contact is an acceptable risk; if yes, a freelancer plus contractors, if no, an agency.",
+        "caption": "Three questions that decide between a freelance SEO and an agency."
+      },
+      {
+        "type": "p",
+        "text": "A hybrid often answers the question better than either option alone. A freelance specialist sets the strategy, topical map and priorities, and an agency or in-house team handles volume work such as content production and link outreach. The business keeps one expert view of the whole site without paying agency rates for planning."
+      },
+      {
+        "type": "h2",
+        "text": "How to Vet a Freelance SEO or an Agency"
+      },
+      {
+        "type": "p",
+        "text": "Vetting a freelance SEO or an agency takes five checks, and each applies to both:"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "**Case studies with context:** results shown with the period, the data source and what else changed.",
+          "**A named person:** who does the work, not only who sells it.",
+          "**A clear scope:** what is delivered, how often, and what is left to you.",
+          "**No ranking guarantee:** no one controls Google's results, so a guaranteed position is a red flag.",
+          "**Ownership:** the accounts, content and data stay in your name if the relationship ends."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Working With Me as a Freelance SEO"
+      },
+      {
+        "type": "p",
+        "text": "Working with me as a freelance SEO means one specialist plans and reviews the work, with a focus on entity research, topical maps and audits. The [freelance and remote SEO option](/services/#work-with-me) runs on an hourly or monthly contract inside your tools and process, and suits agencies that need extra SEO hands as well as businesses with their own developers and writers."
+      }
+    ]
+  },
+  {
+    "slug": "how-to-hire-an-seo-specialist",
+    "date": "2026-12-04",
+    "updated": "2026-12-04",
+    "category": "Hiring SEO Help",
+    "readMinutes": 7,
+    "title": "How to Hire an SEO Specialist: 6 Steps, Questions and Red Flags",
+    "seoTitle": "How to Hire an SEO Specialist: 6 Steps and Red Flags",
+    "seoDescription": "Hire an SEO specialist in six steps: set the goal, pick the hiring model, check real results, ask the right questions, run a paid trial and protect your accounts.",
+    "excerpt": "Hire an SEO specialist in six steps, with the questions Google suggests asking, how to check claimed results, and the red flags that rule a candidate out.",
+    "intro": "To hire an SEO specialist, set a clear goal, choose between an in-house, freelance or agency hire, check the candidate's real results, ask a set of direct questions, run a short paid trial and keep your accounts in your own name. An SEO specialist covers technical, on-page and content work, and rates differ widely by hiring model. Guaranteed rankings are the clearest red flag, and Rajesh Tudu works as a freelance SEO specialist on audits, topical maps and ongoing support.",
+    "blocks": [
+      {
+        "type": "h2",
+        "text": "What Does an SEO Specialist Do?"
+      },
+      {
+        "type": "p",
+        "text": "An SEO specialist improves how a website appears in search results through technical fixes, on-page changes, content planning and links, and measures the effect in Search Console and analytics. Most specialists go deep in one or two of these areas, so the right hire depends on which problem the site has."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "**Technical SEO:** crawling, indexing, site speed, redirects and structured data.",
+          "**On-page SEO:** titles, headings, internal links and how well each page matches its search intent.",
+          "**Content and topical planning:** which pages a site needs and what each one should answer.",
+          "**Off-page SEO:** links and mentions from relevant sites.",
+          "**Measurement:** Search Console, analytics and reporting against a baseline."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How to Hire an SEO Specialist in 6 Steps"
+      },
+      {
+        "type": "p",
+        "text": "Hiring an SEO specialist takes six steps, from setting the goal to granting access:"
+      },
+      {
+        "type": "figure",
+        "diagram": "hire-steps",
+        "alt": "Six steps to hire an SEO specialist: set the goal, choose the model, check real results, ask the questions, run a paid trial, then grant access in your own name.",
+        "caption": "The six steps of hiring an SEO specialist."
+      },
+      {
+        "type": "h3",
+        "text": "1. Set the Goal"
+      },
+      {
+        "type": "p",
+        "text": "The goal of an SEO hire is one measurable outcome, such as recovering traffic after an update, ranking new service pages or preparing a migration. A clear goal tells you which specialist skills matter and gives the candidate something to plan against."
+      },
+      {
+        "type": "h3",
+        "text": "2. Choose the Hiring Model"
+      },
+      {
+        "type": "p",
+        "text": "The hiring model is in-house, freelance or agency, and the choice follows site size and who will make the changes. The [comparison of freelance SEO and agency hires](/blog/freelance-seo-vs-agency/) covers the trade-offs in detail. An in-house hire suits a business with steady SEO work for a full-time role."
+      },
+      {
+        "type": "h3",
+        "text": "3. Check Real Results"
+      },
+      {
+        "type": "p",
+        "text": "Real results are case studies you can check, not screenshots alone. Ask for the reporting period, the data source and what else changed on the site, and where a client allows it, a view of the Search Console data behind the claim."
+      },
+      {
+        "type": "h3",
+        "text": "4. Ask the Right Questions"
+      },
+      {
+        "type": "p",
+        "text": "The right questions test how the candidate works rather than what they promise. The next section lists them."
+      },
+      {
+        "type": "h3",
+        "text": "5. Run a Short Paid Trial"
+      },
+      {
+        "type": "p",
+        "text": "A short paid trial shows how the candidate thinks on your own site. A useful trial is small and scored: review five priority pages, list the three most important fixes with evidence, and explain the expected effect of each. A strong answer ties every fix to data from your site; a weak one repeats a tool report."
+      },
+      {
+        "type": "h3",
+        "text": "6. Grant Access in Your Own Name"
+      },
+      {
+        "type": "p",
+        "text": "Access to Search Console, analytics and the CMS is granted from your own accounts, as a user you can remove. Content, links and reports stay yours when the work ends, so the contract should say so."
+      },
+      {
+        "type": "h2",
+        "text": "Questions to Ask Before Hiring an SEO Specialist"
+      },
+      {
+        "type": "p",
+        "text": "Questions to ask an SEO specialist cover past work, method, timeline and fit. [Google's guide to hiring an SEO suggests asking for examples of previous work, whether the candidate follows Google Search Essentials, and what results to expect in what timeframe](https://developers.google.com/search/docs/fundamentals/do-i-need-seo). Six questions cover the ground:"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Can you show examples of previous work, with the data source and period?",
+          "Do you follow Google Search Essentials?",
+          "What results do you expect, in what timeframe, and how do you measure them?",
+          "What is your experience in my industry?",
+          "Who does the work day to day?",
+          "What do you need from my team to implement your recommendations?"
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Red Flags When Hiring an SEO Specialist"
+      },
+      {
+        "type": "p",
+        "text": "The clearest red flag when hiring an SEO specialist is a guaranteed ranking. Google states that no one can guarantee a number-one ranking, and advises finding someone else if an SEO promises one. Five more signs rule a candidate out:"
+      },
+      {
+        "type": "figure",
+        "diagram": "hire-flags",
+        "alt": "Red flags: guaranteed rankings, secret methods, cheap bulk links, no case studies, accounts in their name, full payment upfront. Green flags: a named scope, evidence for each claim, Search Essentials, your accounts, a paid trial.",
+        "caption": "Red flags that rule a candidate out, and the green flags to look for instead."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "**Secret methods:** a specialist who will not explain what they change.",
+          "**Cheap bulk links:** packages that sell hundreds of links at a low price.",
+          "**No case studies:** no work you can check, or results with no period or source.",
+          "**Accounts in their name:** Search Console, analytics or the domain registered to the specialist.",
+          "**Full payment upfront:** for ongoing work with no deliverables defined."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How Much Does It Cost to Hire an SEO Specialist?"
+      },
+      {
+        "type": "p",
+        "text": "The cost to hire an SEO specialist depends on the hiring model. [Gaurav Tiwari's 2026 hiring guide puts freelance specialists at $75 to $200 an hour or $1,500 to $5,000 a month](https://gauravtiwari.org/hiring-seo-specialist/), and an in-house US salary at $80,000 to $120,000 a year. The Tiwari figures are one practitioner's estimate rather than survey data, so compare them with quotes from the candidates on your shortlist."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Hiring model",
+          "Typical cost",
+          "Best for"
+        ],
+        "rows": [
+          [
+            "Freelance specialist",
+            "$75 to $200 per hour, or $1,500 to $5,000 per month",
+            "Focused problems and teams that implement"
+          ],
+          [
+            "In-house specialist",
+            "$80,000 to $120,000 per year",
+            "Steady, full-time SEO work"
+          ],
+          [
+            "One-off audit or project",
+            "Quoted per scope",
+            "A defined problem such as a migration or an audit"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Hiring Me as Your SEO Specialist"
+      },
+      {
+        "type": "p",
+        "text": "Hiring me as your SEO specialist means one person plans and reviews the work, with a focus on entity research, topical maps and audits. The [SEO services](/services/) run as a one-time audit from $300, a topical map project from $600, ongoing support or freelance work inside your team, and every engagement keeps your accounts in your name."
+      }
+    ]
+  }
+]
